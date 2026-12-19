@@ -1,4 +1,4 @@
-import os, re, hashlib, json, datetime as dt, urllib.request, urllib.parse
+import os, re, hashlib, json, datetime as dt, urllib.request, urllib.parse, urllib.error, time
 from copy import deepcopy
 from pathlib import Path
 from icalendar import Calendar, Event
@@ -132,10 +132,28 @@ def legacy_slam_calendar(calendar):
             events[0].add('uid',uid)
     return clone
 
+def fetch_tournament_feed(slug):
+    # Temporary upstream outages should not invalidate the existing calendars.
+    url='https://tennisdata.io/calendar/'+slug+'.ics'
+    for attempt in range(3):
+        try:
+            return fetch(url)
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (500,502,503,504) or attempt==2:
+                raise
+            reason=f'HTTP {exc.code}'
+        except (urllib.error.URLError,TimeoutError) as exc:
+            if attempt==2:
+                raise
+            reason=type(exc).__name__
+        delay=(5,15)[attempt]
+        print(f'Tournament feed {slug}: {reason}; retry in {delay}s',flush=True)
+        time.sleep(delay)
+
 def update_tournaments():
     pending={}
     for key,slug in SOURCES.items():
-        c=Calendar.from_ical(fetch('https://tennisdata.io/calendar/'+slug+'.ics'))
+        c=Calendar.from_ical(fetch_tournament_feed(slug))
         events=c.walk('VEVENT')
         if not events or any(not e.get('UID') or not e.get('DTSTART') for e in events): raise ValueError('Invalid or empty feed: '+key)
         c['X-WR-CALNAME']=NAMES[key]
