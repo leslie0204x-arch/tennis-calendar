@@ -256,9 +256,7 @@ def match_level(row,tour,stamp,index):
     if len(matches)==1: return matches.pop()
     return 'main' if rid=='2' else 'unknown'
 
-def read_preferences():
-    path=Path('match-preferences.json')
-    data=json.loads(path.read_text(encoding='utf-8')) if path.exists() else DEFAULT_PREFERENCES
+def validate_preferences(data):
     if not isinstance(data,dict) or set(data)!=set(DEFAULT_PREFERENCES): raise ValueError('Invalid match preferences keys')
     players,levels,rounds,alarms=(data[k] for k in ('players','levels','rounds','reminders_minutes'))
     if not isinstance(players,list) or any(not isinstance(x,str) or not x.strip() for x in players): raise ValueError('Invalid players')
@@ -267,7 +265,18 @@ def read_preferences():
     if not isinstance(alarms,list) or any(type(x) is not int or not 1<=x<=10080 for x in alarms) or len(alarms)>4: raise ValueError('Invalid reminders')
     return data
 
-def matches_filter(event,prefs):
+def read_preferences():
+    path=Path('match-preferences.json')
+    data=json.loads(path.read_text(encoding='utf-8')) if path.exists() else DEFAULT_PREFERENCES
+    if not isinstance(data,dict) or not set(data)<=set(DEFAULT_PREFERENCES)|{'atp','wta'}:
+        raise ValueError('Invalid match preferences keys')
+    shared=validate_preferences({k:v for k,v in data.items() if k not in ('atp','wta')})
+    return {**shared,**{tour:validate_preferences(data.get(tour,deepcopy(shared))) for tour in ('atp','wta')}}
+
+def matches_filter(event,prefs,tour=None):
+    # Match IDs are namespaced by source dataset. Never infer gender from names.
+    if tour and not str(event.get('UID','')).startswith(tour+'-'):
+        return False
     level=str(event.get('X-TENNIS-LEVEL','unknown'))
     round_name=str(event.get('X-TENNIS-ROUND','other'))
     names=json.loads(str(event.get('X-TENNIS-PLAYERS','[]')))
@@ -283,16 +292,27 @@ def alarm_event(event,minutes):
         result.add_component(alarm)
     return result
 
+def match_subscriptions(prefs):
+    all_filters={'players':[],'levels':[],'rounds':[],'reminders_minutes':[]}
+    selections={}
+    for tour,display in ((None,''),('atp','ATP 男子 / Men · '),('wta','WTA 女子 / Women · ')):
+        prefix='matches'+('-'+tour if tour else '')
+        profiles=prefs.get(tour,prefs) if tour else prefs
+        if tour:
+            selections[prefix]=(display+'全部单场 / All Matches',all_filters,tour)
+        selections[prefix+'-personal']=(display+'我的关注比赛 / My Matches',profiles,tour)
+        selections[prefix+'-finals']=(display+'半决赛与决赛 / Semifinals & Finals',{**all_filters,'rounds':['semifinal','final'],'reminders_minutes':profiles['reminders_minutes']},tour)
+        for level in ('slam','1000','500','250','finals','main'):
+            selections[prefix+'-level-'+level]=(display+LEVELS[level],{**all_filters,'levels':[level]},tour)
+    return selections
+
 def publish_filtered_matches(cal,prefs):
-    selections={'matches-personal':('我的关注比赛 / My Matches',prefs),
-                'matches-finals':('半决赛与决赛 / Semifinals & Finals',{'players':[],'levels':[],'rounds':['semifinal','final'],'reminders_minutes':prefs['reminders_minutes']})}
-    for level in ('slam','1000','500','250','finals','main'):
-        selections['matches-level-'+level]=(LEVELS[level],{'players':[],'levels':[level],'rounds':[],'reminders_minutes':[]})
-    for slug,(name,filters) in selections.items():
+    selections=match_subscriptions(prefs)
+    for slug,(name,filters,tour) in selections.items():
         filtered=base(name)
         previous=previous_matches(slug)
         for event in cal.walk('VEVENT'):
-            if not matches_filter(event,filters): continue
+            if not matches_filter(event,filters,tour): continue
             new=alarm_event(event,filters['reminders_minutes'])
             old=previous.get(str(new['UID']))
             if old is not None:
