@@ -3,24 +3,40 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '17 3 * * *'
+    - cron: '17 0,6,9,12,15,18,21 * * *'
 permissions:
   contents: write
   pages: write
   id-token: write
-concurrency: tennis-calendar-update
+concurrency:
+  group: tennis-calendar-update
+  cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
-      - run: python update.py
+      - name: Run calendar tests
+        run: python -m unittest discover -s tests -v
+      - name: Update tournament calendar
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 3 * * *'
+        id: tournaments
+        continue-on-error: true
+        run: python update.py --tournaments-only
+      - name: Update or validate match calendar
+        id: matches
+        continue-on-error: true
+        run: python update.py --matches-only
         env:
           RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}
-      - run: |
+          PUBLISH_MATCHES: ${{ vars.PUBLISH_MATCHES }}
+      - name: Save calendars
+        run: |
           git config user.name 'tennis-calendar-bot'
           git config user.email 'actions@users.noreply.github.com'
           git add public
@@ -31,3 +47,8 @@ jobs:
         with:
           path: public
       - uses: actions/deploy-pages@v4
+      - name: Report source errors
+        if: steps.tournaments.outcome == 'failure' || steps.matches.outcome == 'failure'
+        run: |
+          echo 'One or more data sources failed. The last available published files remain available.' >> "$GITHUB_STEP_SUMMARY"
+          exit 1
