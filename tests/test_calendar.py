@@ -23,6 +23,19 @@ class Tests(unittest.TestCase):
         new=update.match_event(uid,stamp+dt.timedelta(hours=2),title,old)
         self.assertEqual(str(new['UID']),str(old['UID']))
         self.assertEqual(int(new['SEQUENCE']),1)
+    def test_tournament_temporary_outage_retry(self):
+        error=update.urllib.error.HTTPError('https://example.com',503,'Unavailable',{},None)
+        with patch.object(update,'fetch',side_effect=[error,error,b'calendar']) as fetch, patch.object(update.time,'sleep') as sleep:
+            self.assertEqual(update.fetch_tournament_feed('atp'),b'calendar')
+            self.assertEqual(fetch.call_count,3)
+            self.assertEqual([call.args[0] for call in sleep.call_args_list],[5,15])
+    def test_tournament_permanent_error_no_retry(self):
+        error=update.urllib.error.HTTPError('https://example.com',404,'Not found',{},None)
+        with patch.object(update,'fetch',side_effect=error) as fetch, patch.object(update.time,'sleep') as sleep:
+            with self.assertRaises(update.urllib.error.HTTPError):
+                update.fetch_tournament_feed('atp')
+            self.assertEqual(fetch.call_count,1)
+            sleep.assert_not_called()
     def test_pagination_cap(self):
         with patch.object(update,'fetch',return_value=b'{"data":[{}],"hasNextPage":true}') as f:
             with self.assertRaises(ValueError):
