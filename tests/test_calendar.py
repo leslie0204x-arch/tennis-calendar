@@ -33,6 +33,21 @@ class Tests(unittest.TestCase):
         cal=update.base('Test')
         cal.add_component(reminded)
         self.assertEqual(len(update.Calendar.from_ical(cal.to_ical()).walk('VALARM')),2)
+    def test_separate_mens_womens_feeds(self):
+        atp=update.Event(); atp.add('uid','atp-123@personal-tennis-calendar')
+        wta=update.Event(); wta.add('uid','wta-123@personal-tennis-calendar')
+        for event in (atp,wta):
+            event.add('X-TENNIS-LEVEL','slam')
+            event.add('X-TENNIS-ROUND','final')
+        prefs={**update.DEFAULT_PREFERENCES,'atp':{**update.DEFAULT_PREFERENCES,'reminders_minutes':[30]},'wta':{**update.DEFAULT_PREFERENCES,'reminders_minutes':[60]}}
+        feeds=update.match_subscriptions(prefs)
+        for slug,expected,excluded in [('matches-atp-personal',atp,wta),('matches-wta-personal',wta,atp),('matches-atp-finals',atp,wta),('matches-wta-level-slam',wta,atp),('matches-atp',atp,wta)]:
+            _,filters,tour=feeds[slug]
+            self.assertTrue(update.matches_filter(expected,filters,tour),slug)
+            self.assertFalse(update.matches_filter(excluded,filters,tour),slug)
+        self.assertEqual(feeds['matches-atp-personal'][1]['reminders_minutes'],[30])
+        self.assertEqual(feeds['matches-wta-personal'][1]['reminders_minutes'],[60])
+        self.assertIsNone(feeds['matches-personal'][2])
     def test_level_not_guessed(self):
         row={**self.row(),'tournament':{'name':'Test Open','rankId':2}}
         stamp=dt.datetime(2027,1,17,tzinfo=dt.timezone.utc)
