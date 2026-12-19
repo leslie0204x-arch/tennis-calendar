@@ -1,4 +1,5 @@
 import os, json, datetime as dt, urllib.request, urllib.parse
+from copy import deepcopy
 from pathlib import Path
 from icalendar import Calendar, Event
 OUT=Path('public'); OUT.mkdir(exist_ok=True)
@@ -15,6 +16,7 @@ def write(name, cal):
 def base(name):
     c=Calendar(); c.add('prodid','-//Personal Tennis Calendar//ZH'); c.add('version','2.0'); c.add('x-wr-calname',name); return c
 def update_tournaments():
+    pending={}
     for key,slug in SOURCES.items():
         c=Calendar.from_ical(fetch('https://tennisdata.io/calendar/'+slug+'.ics'))
         events=c.walk('VEVENT')
@@ -22,6 +24,8 @@ def update_tournaments():
         c['X-WR-CALNAME']=NAMES[key]
         for e in events:
             if e.get('SUMMARY'): e['SUMMARY']=translate(str(e['SUMMARY']))
+        pending[key]=c
+    for key,c in pending.items():
         write(key,c)
 def label(obj):
     return str(obj.get('name') or '') if isinstance(obj,dict) else str(obj or '')
@@ -59,6 +63,27 @@ def fixtures(key,tour):
             return
     raise ValueError('Fixtures pagination exceeded safe per-run request limit; existing calendar retained')
 
+def match_event(uid,stamp,title,old=None,now=None):
+    now=now or dt.datetime.now(dt.timezone.utc)
+    description='计划开赛时间；可能因前序比赛或天气变化。结束时间未确定。数据源：Tennis API'
+    if old is not None and old.decoded('DTSTART')==stamp and str(old.get('SUMMARY'))==title and str(old.get('DESCRIPTION'))==description:
+        return deepcopy(old)
+    event=Event()
+    event.add('uid',uid)
+    event.add('dtstamp',now)
+    event.add('dtstart',stamp)
+    event.add('sequence',int(old.get('SEQUENCE',0))+1 if old is not None else 0)
+    event.add('summary',title)
+    event.add('description',description)
+    return event
+
+def previous_matches():
+    path=OUT/'matches.ics'
+    if not path.exists():
+        return {}
+    old=Calendar.from_ical(path.read_bytes())
+    return {str(e['UID']):e for e in old.walk('VEVENT') if e.get('UID') and e.get('DTSTART')}
+
 def update_matches():
     key=os.environ.get('RAPIDAPI_KEY')
     if not key:
@@ -67,10 +92,14 @@ def update_matches():
     publish=os.environ.get('PUBLISH_MATCHES','').lower()=='true'
     cal=base('网球单场比赛')
     seen=set()
+    old=previous_matches() if publish else {}
+    total_rows=0
+    now=dt.datetime.now(dt.timezone.utc)
     for tour in ('atp','wta'):
         total,scheduled,unscheduled=0,0,0
         for row in fixtures(key,tour):
             total+=1
+            total_rows+=1
             match=parse_match(row,tour)
             if match is None:
                 unscheduled+=1
@@ -80,23 +109,27 @@ def update_matches():
                 continue
             seen.add(uid)
             scheduled+=1
-            e=Event()
-            e.add('uid',uid)
-            e.add('dtstamp',dt.datetime.now(dt.timezone.utc))
-            e.add('dtstart',stamp)
-            e.add('summary',title)
-            e.add('description','计划开赛时间；可能因前序比赛或天气变化。结束时间未确定。数据源：Tennis API')
-            cal.add_component(e)
+            cal.add_component(match_event(uid,stamp,title,old.get(uid),now))
         print(f'{tour.upper()} API OK: rows={total}, scheduled={scheduled}, time_tba={unscheduled}')
     # This serializes the calendar even in validation mode, without publishing or logging match data.
     Calendar.from_ical(cal.to_ical())
     if publish:
+        if total_rows==0 and old and any(isinstance(e.decoded('DTSTART'),dt.datetime) and e.decoded('DTSTART')>=now for e in old.values()):
+            print('Empty upstream snapshot with future matches present; existing calendar retained')
+            return
+        # Retain recently started entries for review; never invent results.
+        for uid,event in old.items():
+            if uid not in seen:
+                stamp=event.decoded('DTSTART')
+                if isinstance(stamp,dt.datetime) and now-dt.timedelta(days=7)<=stamp<now:
+                    cal.add_component(event)
         write('matches',cal)
-        print(f'Match calendar written: {len(seen)} timed events')
+        print(f'Match calendar written: {len(seen)} scheduled events plus recent entries')
     else:
         print(f'Validation only: {len(seen)} timed events; match data not published')
 
 if __name__=='__main__':
     import sys
     if '--matches-only' in sys.argv: update_matches()
+    elif '--tournaments-only' in sys.argv: update_tournaments()
     else: update_tournaments(); update_matches()
