@@ -1,7 +1,7 @@
-import os, re, hashlib, json, datetime as dt, urllib.request, urllib.parse, urllib.error, time
+import os, re, hashlib, json, datetime as dt, urllib.request, urllib.parse, urllib.error, time, unicodedata
 from copy import deepcopy
 from pathlib import Path
-from icalendar import Calendar, Event
+from icalendar import Calendar, Event, Alarm
 OUT=Path('public'); OUT.mkdir(exist_ok=True)
 SOURCES={'tour':'tour','atp':'atp','wta':'wta','grand-slams':'grand-slams'}
 NAMES={'tour':'网球巡回赛','atp':'ATP 男子巡回赛','wta':'WTA 女子巡回赛','grand-slams':'四大满贯'}
@@ -186,7 +186,8 @@ def parse_match(row,tour):
     if stamp.tzinfo is None:
         raise ValueError('Missing match time zone')
     round_name=label(row.get('round'))
-    round_name=ROUND_NAMES.get(round_name,('轮次 / Round: '+round_name) if round_name else '轮次待定 / Round TBD')
+    code=round_code(row)
+    round_name={'semifinal':'半决赛 / Semifinal','final':'决赛 / Final'}.get(code,ROUND_NAMES.get(round_name,('轮次 / Round: '+round_name) if round_name else '轮次待定 / Round TBD'))
     uid=f'{tour}-{mid}@personal-tennis-calendar'
     return uid,stamp.astimezone(dt.timezone.utc),f"🎾 {translate(tournament)}｜{'男单 / Men’s singles' if tour=='atp' else '女单 / Women’s singles'} {round_name}｜{p1} vs {p2}"
 
@@ -201,10 +202,122 @@ def fixtures(key,tour):
             return
     raise ValueError('Fixtures pagination exceeded safe per-run request limit; existing calendar retained')
 
-def match_event(uid,stamp,title,old=None,now=None):
+LEVELS={'slam':'四大满贯 / Grand Slam','1000':'ATP/WTA 1000','500':'ATP/WTA 500','250':'ATP/WTA 250','finals':'年终总决赛 / Tour Finals','main':'巡回赛（级别未细分） / Main Tour','unknown':'级别未确认 / Unknown'}
+PLAYER_ALIASES={'辛纳':'sinner','阿尔卡拉斯':'alcaraz','德约科维奇':'djokovic','郑钦文':'qinwen zheng','斯瓦泰克':'swiatek','萨巴伦卡':'sabalenka','高芙':'gauff','梅德韦杰夫':'medvedev','兹维列夫':'zverev','纳达尔':'nadal','费德勒':'federer','张之臻':'zhizhen zhang','商竣程':'juncheng shang','王欣瑜':'xinyu wang','王曦雨':'xiyu wang','莱巴金娜':'rybakina','佩古拉':'pegula','鲍里妮':'paolini','穆塞蒂':'musetti'}
+DEFAULT_PREFERENCES={'players':[],'levels':['slam','1000'],'rounds':['semifinal','final'],'reminders_minutes':[1440,30]}
+def norm(value):
+    return ' '.join(re.findall(r'\w+', ''.join(ch for ch in unicodedata.normalize('NFKD',str(value).casefold()) if not unicodedata.combining(ch))))
+
+def player_match(query, name):
+    q=norm(PLAYER_ALIASES.get(query.strip(),query))
+    n=norm(name)
+    # Full names (including reversed order) or a complete surname, not substring matches.
+    return bool(q) and (q==n or sorted(q.split())==sorted(n.split()) or (len(q.split())==1 and q in n.split()))
+
+def round_code(row):
+    raw=label(row.get('round'))
+    r=norm(raw)
+    obj=row.get('round') if isinstance(row.get('round'),dict) else {}
+    rid=str(row.get('roundId') or obj.get('id') or '')
+    if r in ('1 2','semifinal','semi final','semifinals','semi finals','sf') or rid=='10': return 'semifinal'
+    if r in ('final','finals','f') or rid=='12': return 'final'
+    return 'other'
+
+def annual_levels():
+    # Reuse existing yearly ICS; no additional API calls. Only accept unambiguous same-tour name/date matches.
+    out={}
+    for tour in ('atp','wta'):
+        path=OUT/(tour+'.ics')
+        if not path.exists(): continue
+        for e in Calendar.from_ical(path.read_bytes()).walk('VEVENT'):
+            title=str(e.get('SUMMARY','')).split(' / ')[-1].strip().removeprefix('◎').strip()
+            title=re.sub(r'\s+\d{4}$','',title)
+            start=e.decoded('DTSTART')
+            end=e.decoded('DTEND') if e.get('DTEND') else start
+            if type(start) is not dt.date or type(end) is not dt.date: continue
+            m=re.search(r'\b'+tour.upper()+r'\s+(250|500|1000)\b',str(e.get('DESCRIPTION','')))
+            if m: out.setdefault((tour,norm(title)),[]).append((start,end,m.group(1)))
+    return out
+
+def match_level(row,tour,stamp,index):
+    obj=row.get('tournament')
+    obj=obj if isinstance(obj,dict) else {}
+    rank=obj.get('rank') if isinstance(obj.get('rank'),dict) else {}
+    rid=str(obj.get('rankId') or rank.get('id') or rank.get('rank_id') or '')
+    if rid in ('4','3','7'): return {'4':'slam','3':'1000','7':'finals'}[rid]
+    if rid and rid!='2': return 'unknown'
+    tier=str(obj.get('tier') or '')
+    m=re.fullmatch(r'(?:ATP|WTA)\s*(250|500|1000)',tier.strip(),re.I)
+    if m: return m.group(1)
+    name=norm(label(row.get('tournament')))
+    if name in {norm(x) for x in ('Australian Open','Roland Garros','French Open','Wimbledon','US Open')}: return 'slam'
+    day=stamp.date()
+    matches={level for start,end,level in index.get((tour,name),[]) if start-dt.timedelta(days=1)<=day<end+dt.timedelta(days=1)}
+    if len(matches)==1: return matches.pop()
+    return 'main' if rid=='2' else 'unknown'
+
+def read_preferences():
+    path=Path('match-preferences.json')
+    data=json.loads(path.read_text(encoding='utf-8')) if path.exists() else DEFAULT_PREFERENCES
+    if not isinstance(data,dict) or set(data)!=set(DEFAULT_PREFERENCES): raise ValueError('Invalid match preferences keys')
+    players,levels,rounds,alarms=(data[k] for k in ('players','levels','rounds','reminders_minutes'))
+    if not isinstance(players,list) or any(not isinstance(x,str) or not x.strip() for x in players): raise ValueError('Invalid players')
+    if not isinstance(levels,list) or any(x not in LEVELS for x in levels): raise ValueError('Invalid levels')
+    if not isinstance(rounds,list) or any(x not in ('semifinal','final','other') for x in rounds): raise ValueError('Invalid rounds')
+    if not isinstance(alarms,list) or any(type(x) is not int or not 1<=x<=10080 for x in alarms) or len(alarms)>4: raise ValueError('Invalid reminders')
+    return data
+
+def matches_filter(event,prefs):
+    level=str(event.get('X-TENNIS-LEVEL','unknown'))
+    round_name=str(event.get('X-TENNIS-ROUND','other'))
+    names=json.loads(str(event.get('X-TENNIS-PLAYERS','[]')))
+    return (not prefs['levels'] or level in prefs['levels']) and (not prefs['rounds'] or round_name in prefs['rounds']) and (not prefs['players'] or any(player_match(q,n) for q in prefs['players'] for n in names))
+
+def alarm_event(event,minutes):
+    result=deepcopy(event)
+    for minute in sorted(set(minutes),reverse=True):
+        alarm=Alarm()
+        alarm.add('action','DISPLAY')
+        alarm.add('trigger',dt.timedelta(minutes=-minute))
+        alarm.add('description','网球比赛即将开始 / Tennis match starts soon')
+        result.add_component(alarm)
+    return result
+
+def publish_filtered_matches(cal,prefs):
+    selections={'matches-personal':('我的关注比赛 / My Matches',prefs),
+                'matches-finals':('半决赛与决赛 / Semifinals & Finals',{'players':[],'levels':[],'rounds':['semifinal','final'],'reminders_minutes':prefs['reminders_minutes']})}
+    for level in ('slam','1000','500','250','finals','main'):
+        selections['matches-level-'+level]=(LEVELS[level],{'players':[],'levels':[level],'rounds':[],'reminders_minutes':[]})
+    for slug,(name,filters) in selections.items():
+        filtered=base(name)
+        previous=previous_matches(slug)
+        for event in cal.walk('VEVENT'):
+            if not matches_filter(event,filters): continue
+            new=alarm_event(event,filters['reminders_minutes'])
+            old=previous.get(str(new['UID']))
+            if old is not None:
+                # Alarm/filter changes should propagate without changing the match UID.
+                seq=max(int(old.get('SEQUENCE',0)),int(new.get('SEQUENCE',0)))
+                del new['SEQUENCE']; new.add('sequence',seq)
+                new['DTSTAMP']=old['DTSTAMP']
+                if new.to_ical()!=old.to_ical():
+                    del new['SEQUENCE']; new.add('sequence',seq+1)
+                    del new['DTSTAMP']; new.add('dtstamp',dt.datetime.now(dt.timezone.utc))
+            filtered.add_component(new)
+        Calendar.from_ical(filtered.to_ical())
+        write(slug,filtered)
+    path=OUT/'match-preferences.json'
+    tmp=path.with_suffix('.tmp')
+    tmp.write_text(json.dumps(prefs,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    tmp.replace(path)
+
+def match_event(uid,stamp,title,old=None,now=None,metadata=None):
     now=now or dt.datetime.now(dt.timezone.utc)
     description='计划开赛时间；可能因前序比赛或天气变化。结束时间未确定。\nScheduled start; subject to change due to earlier matches or weather. End time is not confirmed.\n数据来源 / Source: Tennis API'
-    if old is not None and old.decoded('DTSTART')==stamp and str(old.get('SUMMARY'))==title and str(old.get('DESCRIPTION'))==description:
+    metadata=metadata or {}
+    if 'X-TENNIS-LEVEL' in metadata:
+        description+='\n赛事级别 / Level: '+LEVELS[metadata['X-TENNIS-LEVEL']]
+    if old is not None and old.decoded('DTSTART')==stamp and str(old.get('SUMMARY'))==title and str(old.get('DESCRIPTION'))==description and all(str(old.get(k,''))==v for k,v in metadata.items()):
         return deepcopy(old)
     event=Event()
     event.add('uid',uid)
@@ -213,10 +326,11 @@ def match_event(uid,stamp,title,old=None,now=None):
     event.add('sequence',int(old.get('SEQUENCE',0))+1 if old is not None else 0)
     event.add('summary',title)
     event.add('description',description)
+    for k,v in metadata.items(): event.add(k,v)
     return event
 
-def previous_matches():
-    path=OUT/'matches.ics'
+def previous_matches(slug='matches'):
+    path=OUT/(slug+'.ics')
     if not path.exists():
         return {}
     old=Calendar.from_ical(path.read_bytes())
@@ -228,7 +342,9 @@ def update_matches():
         print('No RAPIDAPI_KEY: matches skipped')
         return
     publish=os.environ.get('PUBLISH_MATCHES','').lower()=='true'
-    cal=base('网球单场比赛')
+    prefs=read_preferences() if publish else None
+    levels=annual_levels()
+    cal=base('网球单场比赛 / Tennis Matches')
     seen=set()
     old=previous_matches() if publish else {}
     total_rows=0
@@ -247,13 +363,16 @@ def update_matches():
                 continue
             seen.add(uid)
             scheduled+=1
-            cal.add_component(match_event(uid,stamp,title,old.get(uid),now))
+            metadata={'X-TENNIS-LEVEL':match_level(row,tour,stamp,levels),'X-TENNIS-ROUND':round_code(row),'X-TENNIS-PLAYERS':json.dumps([label(row.get('player1')),label(row.get('player2'))],ensure_ascii=False)}
+            cal.add_component(match_event(uid,stamp,title,old.get(uid),now,metadata))
         print(f'{tour.upper()} API OK: rows={total}, scheduled={scheduled}, time_tba={unscheduled}')
     # This serializes the calendar even in validation mode, without publishing or logging match data.
     Calendar.from_ical(cal.to_ical())
     if publish:
         if total_rows==0 and old and any(isinstance(e.decoded('DTSTART'),dt.datetime) and e.decoded('DTSTART')>=now for e in old.values()):
             print('Empty upstream snapshot with future matches present; existing calendar retained')
+            for event in old.values(): cal.add_component(event)
+            publish_filtered_matches(cal,prefs)
             return
         # Retain recently started entries for review; never invent results.
         for uid,event in old.items():
@@ -262,6 +381,7 @@ def update_matches():
                 if isinstance(stamp,dt.datetime) and now-dt.timedelta(days=7)<=stamp<now:
                     cal.add_component(event)
         write('matches',cal)
+        publish_filtered_matches(cal,prefs)
         print(f'Match calendar written: {len(seen)} scheduled events plus recent entries')
     else:
         print(f'Validation only: {len(seen)} timed events; match data not published')
