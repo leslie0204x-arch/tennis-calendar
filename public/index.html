@@ -5,13 +5,16 @@
 </style></head><body>
 <header><h1>🎾 网球赛事日历</h1><p>Tennis Calendar · Apple Calendar / iCloud</p></header>
 <section><h2>年度赛事 / Tournament Calendar</h2><p class="note">综合、ATP、WTA 均含四大满贯，按需订阅，避免重复。</p><div id="tournaments"></div></section>
-<section><h2>单场比赛 / Matches</h2><div id="matches"></div><p class="note">请选择一个适合的比赛日历，重叠订阅可能重复显示。仅显示已公布开赛时间的比赛；暂无赛程时日历为空。</p><details><summary>按赛事级别订阅 / By level</summary><div id="levels"></div><p class="note">250/500 级别若无法从数据源或年度日历准确确认，暂归入未细分巡回赛。</p></details></section>
+<section><h2>ATP 男子单场比赛 / Men's Matches</h2><div id="matches-atp"></div><details><summary>按赛事级别订阅 / By level</summary><div id="levels-atp"></div></details></section>
+<section><h2>WTA 女子单场比赛 / Women's Matches</h2><div id="matches-wta"></div><details><summary>按赛事级别订阅 / By level</summary><div id="levels-wta"></div></details></section>
+<p class="note">男女比赛独立订阅，可分别设置颜色与关注条件。每组建议选择一个日历，避免重叠。250/500 级别不能准确确认时暂归未细分巡回赛。仅显示已公布开赛时间的比赛。</p>
+<details><summary>原综合单场比赛订阅 / Combined feeds</summary><section><div id="matches"></div><details><summary>综合赛事级别 / Combined levels</summary><div id="levels"></div></details></section></details>
 <section><h2>我的关注设置 / My Preferences</h2><p>修改设置后保存到 GitHub，运行更新任务，原订阅地址保持不变。</p>
-<h3><label for="players">关注球员 / Players</label></h3><textarea id="players" rows="2" placeholder="不限球员；可填写辛纳、Alcaraz、郑钦文等"></textarea><p class="note">多个姓名用逗号或换行分隔；常见中文名及英文全名/姓氏均可。</p>
+<h3><label for="profile">配置日历 / Calendar profile</label></h3><select id="profile"><option value="atp">ATP 男子关注 / Men</option><option value="wta">WTA 女子关注 / Women</option><option value="combined">原综合关注 / Combined</option></select><p class="note">可分别设置男女球员、级别、轮次和提醒，切换时保留尚未提交的修改。</p><h3><label for="players">关注球员 / Players</label></h3><textarea id="players" rows="2" placeholder="不限球员；可填写辛纳、Alcaraz、郑钦文等"></textarea><p class="note">多个姓名用逗号或换行分隔；常见中文名及英文全名/姓氏均可。</p>
 <h3>赛事级别 / Level</h3><div id="level-options" class="choices"></div><p class="note">不选任何级别代表不限级别。</p>
 <h3>比赛轮次 / Round</h3><div id="round-options" class="choices"></div><p class="note">不选任何轮次代表全部轮次。</p>
 <h3><label for="reminders">赛前提醒 / Alerts</label></h3><select id="reminders"><option value="">不提醒 / None</option><option value="15">提前15分钟 / 15 min</option><option value="30">提前30分钟 / 30 min</option><option value="60">提前1小时 / 1 hour</option><option value="1440">提前1天 / 1 day</option><option value="1440,30">提前1天 + 30分钟 / 1 day + 30 min</option></select>
-<div class="actions"><button class="primary" id="copy-config">复制新设置 / Copy settings</button><a class="action" href="https://github.com/leslie0204x-arch/tennis-calendar/edit/main/match-preferences.json" target="_blank" rel="noopener">打开 GitHub 保存设置</a><a class="action" href="https://github.com/leslie0204x-arch/tennis-calendar/actions" target="_blank" rel="noopener">运行更新</a></div><p id="status" role="status" class="note"></p><p class="note">将复制的内容替换配置文件全部内容并提交（Commit changes），再手动运行 Update tennis calendars。网页不会直接修改 GitHub。设置对“我的关注比赛”生效，半决赛/决赛预设仅共享提醒时间。Apple 日历需要允许订阅日历提醒及系统通知；实际提醒受刷新延迟影响。</p></section>
+<div class="actions"><button class="primary" id="copy-config">复制新设置 / Copy settings</button><a class="action" href="https://github.com/leslie0204x-arch/tennis-calendar/edit/main/match-preferences.json" target="_blank" rel="noopener">打开 GitHub 保存设置</a><a class="action" href="https://github.com/leslie0204x-arch/tennis-calendar/actions" target="_blank" rel="noopener">运行更新</a></div><p id="status" role="status" class="note"></p><p class="note">将复制的内容替换配置文件全部内容并提交（Commit changes），再手动运行 Update tennis calendars。网页不会直接修改 GitHub。设置对所选男女“我的关注比赛”生效，对应半决赛/决赛预设仅使用同组提醒时间。Apple 日历需要允许订阅日历提醒及系统通知；实际提醒受刷新延迟影响。</p></section>
 <script>
 const levels={slam:'四大满贯 / Grand Slam','1000':'ATP/WTA 1000','500':'ATP/WTA 500','250':'ATP/WTA 250',finals:'年终总决赛 / Finals',main:'未细分巡回赛 / Main Tour',unknown:'级别未确认 / Unknown'};
 const rounds={semifinal:'半决赛 / Semifinal',final:'决赛 / Final',other:'其他轮次 / Other'};
@@ -21,12 +24,27 @@ feed('matches','matches-personal','我的关注比赛 / My Matches','按下方�
 feed('matches','matches-finals','半决赛与决赛 / Semifinals & Finals','不限球员与赛事级别，包含赛前提醒');
 feed('matches','matches','全部单场比赛 / All Matches','所有已排时的受支持单打，无额外提醒');
 for(const [id,name] of Object.entries(levels))if(id!=='unknown')feed('levels','matches-level-'+id,name);
+for(const tour of ['atp','wta']){
+const prefix='matches-'+tour;
+feed(prefix,prefix+'-personal','我的关注比赛 / My Matches','独立关注设置、包含赛前提醒');
+feed(prefix,prefix+'-finals','半决赛与决赛 / Semifinals & Finals','不限球员及级别、包含本组提醒');
+feed(prefix,prefix,'全部单场比赛 / All Matches','本组所有已排时的单打，无额外提醒');
+for(const [id,name] of Object.entries(levels))if(id!=='unknown')feed('levels-'+tour,prefix+'-level-'+id,name.replace('ATP/WTA',tour.toUpperCase()));
+}
 function options(parent,items){for(const [key,label] of Object.entries(items)){const wrap=document.createElement('label');wrap.className='option';const input=document.createElement('input');input.type='checkbox';input.value=key;wrap.append(input,document.createTextNode(label));document.getElementById(parent).append(wrap)}}
 options('level-options',levels);options('round-options',rounds);
 function check(parent,values){document.querySelectorAll('#'+parent+' input').forEach(x=>x.checked=values.includes(x.value))}
 function fill(p){document.getElementById('players').value=p.players.join(', ');check('level-options',p.levels);check('round-options',p.rounds);const sel=document.getElementById('reminders');const value=[...p.reminders_minutes].sort((a,b)=>b-a).join(',');if(![...sel.options].some(x=>x.value===value)){const o=new Option('自定义 / Custom: '+value+' min',value);sel.add(o)}sel.value=value}
-fill({players:[],levels:['slam','1000'],rounds:['semifinal','final'],reminders_minutes:[1440,30]});
-fetch('match-preferences.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(fill).catch(()=>{document.getElementById('status').textContent='首次部署前显示默认设置。'});
+const defaults={players:[],levels:['slam','1000'],rounds:['semifinal','final'],reminders_minutes:[1440,30]};
+let active='atp';
+let profiles={combined:structuredClone(defaults),atp:structuredClone(defaults),wta:structuredClone(defaults)};
+let dirty=false;
+fill(profiles[active]);
 const selected=id=>[...document.querySelectorAll('#'+id+' input:checked')].map(x=>x.value);
-document.getElementById('copy-config').onclick=async()=>{const p={players:[...new Set(document.getElementById('players').value.split(/[,，、\n]+/).map(x=>x.trim()).filter(Boolean))],levels:selected('level-options'),rounds:selected('round-options'),reminders_minutes:document.getElementById('reminders').value.split(',').filter(Boolean).map(Number)};const content=JSON.stringify(p,null,2);try{await navigator.clipboard.writeText(content);document.getElementById('status').textContent='已复制。请打开 GitHub 保存设置并运行更新。'}catch{window.prompt('复制配置',content)}};
+function collect(){return {players:[...new Set(document.getElementById('players').value.split(/[,，、\n]+/).map(x=>x.trim()).filter(Boolean))],levels:selected('level-options'),rounds:selected('round-options'),reminders_minutes:document.getElementById('reminders').value.split(',').filter(Boolean).map(Number)}}
+function init(data){const shared={players:data.players,levels:data.levels,rounds:data.rounds,reminders_minutes:data.reminders_minutes};profiles={combined:shared,atp:data.atp||structuredClone(shared),wta:data.wta||structuredClone(shared)};fill(profiles[active])}
+fetch('match-preferences.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{if(!dirty)init(data)}).catch(()=>{document.getElementById('status').textContent='首次部署前显示默认设置。'});
+document.getElementById('profile').onchange=e=>{dirty=true;profiles[active]=collect();active=e.target.value;fill(profiles[active])};
+for(const id of ['players','level-options','round-options','reminders'])document.getElementById(id).addEventListener('input',()=>dirty=true);
+document.getElementById('copy-config').onclick=async()=>{profiles[active]=collect();const p={...profiles.combined,atp:profiles.atp,wta:profiles.wta};const content=JSON.stringify(p,null,2);try{await navigator.clipboard.writeText(content);document.getElementById('status').textContent='已复制男女两组设置。请打开 GitHub 保存设置并运行更新。'}catch{window.prompt('复制配置',content)}};
 </script></body></html>
