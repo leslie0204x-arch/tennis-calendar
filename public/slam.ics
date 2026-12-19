@@ -1,59 +1,78 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Personal Tennis Calendar//ZH
+PRODID:-//TennisData//Tennis schedule//EN
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Tennis by the numbers. ATP\, WTA and ITF tournament dates and
+  the order of play\, updated daily. https://tennisdata.io/schedule
+NAME:TennisData · Grand Slams
 X-WR-CALNAME:四大满贯
-REFRESH-INTERVAL;VALUE=DURATION:PT1H
+COLOR:greenyellow
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-APPLE-CALENDAR-COLOR:#DCF53B
+X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:59c499768322e3743d90629b1d3eff08@tennis-calendar
-DTSTAMP:20261219T023524Z
-SEQUENCE:0
-SUMMARY:🎾 四大满贯｜澳网
-DESCRIPTION:Australian Open\n赛事日期（正赛）\n来源：https://www
- .tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-d
- ates-of-the-season-868131.html
+SUMMARY:◎ 澳大利亚网球公开赛 2027
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270201
-URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
- rnaments-and-dates-of-the-season-868131.html
+DTSTAMP:20261219T035342Z
+UID:59c499768322e3743d90629b1d3eff08@tennis-calendar
+DESCRIPTION:四大满贯｜男女赛事合并展示\n\n男子赛事：\nGr
+ and Slam · Hard\nDefending champion: Carlos Alcaraz\n\nDraw and results: 
+ https://tennisdata.io/tournaments/2027-australian-open\n\nTennisData · Te
+ nnis by the numbers\n\n女子赛事：\nGrand Slam · Hard\nDefending cham
+ pion: Elena Rybakina\n\nDraw and results: https://tennisdata.io/tournament
+ s/2027-wta-australian-open\n\nTennisData · Tennis by the numbers
+LOCATION:Melbourne
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-australian-open
 END:VEVENT
 BEGIN:VEVENT
-UID:61d9bea260c8668c6dc6ae06d40a5f9c@tennis-calendar
-DTSTAMP:20261219T023524Z
-SEQUENCE:0
-SUMMARY:🎾 四大满贯｜法网
-DESCRIPTION:Roland-Garros\n赛事日期（正赛）\n来源：https://www.t
- ennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dat
- es-of-the-season-868131.html
+SUMMARY:◎ 法国网球公开赛 2027
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270607
-URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
- rnaments-and-dates-of-the-season-868131.html
+DTSTAMP:20261219T035342Z
+UID:61d9bea260c8668c6dc6ae06d40a5f9c@tennis-calendar
+DESCRIPTION:四大满贯｜男女赛事合并展示\n\n男子赛事：\nGr
+ and Slam · Clay\nDefending champion: Alexander Zverev\n\nDraw and results
+ : https://tennisdata.io/tournaments/2027-roland-garros\n\nTennisData · Te
+ nnis by the numbers\n\n女子赛事：\nGrand Slam · Clay\nDefending cham
+ pion: Mirra Andreeva\n\nDraw and results: https://tennisdata.io/tournament
+ s/2027-wta-french-open\n\nTennisData · Tennis by the numbers
+LOCATION:Paris
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-roland-garros
 END:VEVENT
 BEGIN:VEVENT
-UID:823b606f9c9538134fc464de2f88bc2f@tennis-calendar
-DTSTAMP:20261219T023524Z
-SEQUENCE:0
-SUMMARY:🎾 四大满贯｜温网
-DESCRIPTION:Wimbledon\n赛事日期（正赛）\n来源：https://www.tenni
- smajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-o
- f-the-season-868131.html
+SUMMARY:◎ 温布尔登网球锦标赛 2027
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270712
-URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
- rnaments-and-dates-of-the-season-868131.html
+DTSTAMP:20261219T035342Z
+UID:823b606f9c9538134fc464de2f88bc2f@tennis-calendar
+DESCRIPTION:四大满贯｜男女赛事合并展示\n\n男子赛事：\nGr
+ and Slam · Grass\nDefending champion: Jannik Sinner\n\nDraw and results: 
+ https://tennisdata.io/tournaments/2027-wimbledon\n\nTennisData · Tennis b
+ y the numbers\n\n女子赛事：\nGrand Slam · Grass\nDefending champion:
+  Linda Noskova\n\nDraw and results: https://tennisdata.io/tournaments/2027
+ -wta-wimbledon\n\nTennisData · Tennis by the numbers
+LOCATION:London
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wimbledon
 END:VEVENT
 BEGIN:VEVENT
-UID:e7533d56c1730383ce520899c5a1d5a6@tennis-calendar
-DTSTAMP:20261219T023524Z
-SEQUENCE:0
-SUMMARY:🎾 四大满贯｜美网
-DESCRIPTION:US Open\n赛事日期（正赛）\n来源：https://www.tennism
- ajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-
- the-season-868131.html
+SUMMARY:◎ 美国网球公开赛 2027
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270913
-URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
- rnaments-and-dates-of-the-season-868131.html
+DTSTAMP:20261219T035342Z
+UID:e7533d56c1730383ce520899c5a1d5a6@tennis-calendar
+DESCRIPTION:四大满贯｜男女赛事合并展示\n\n男子赛事：\nGr
+ and Slam · Hard\nDefending champion: Alexander Zverev\n\nDraw and results
+ : https://tennisdata.io/tournaments/2027-us-open\n\nTennisData · Tennis b
+ y the numbers\n\n女子赛事：\nGrand Slam · Hard\nDefending champion: 
+ Elena Rybakina\n\nDraw and results: https://tennisdata.io/tournaments/2027
+ -wta-us-open\n\nTennisData · Tennis by the numbers
+LOCATION:New York
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-us-open
 END:VEVENT
 END:VCALENDAR
