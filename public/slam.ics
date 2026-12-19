@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Personal Tennis Calendar//ZH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:四大满贯
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+BEGIN:VEVENT
+UID:59c499768322e3743d90629b1d3eff08@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 四大满贯｜澳网
+DESCRIPTION:Australian Open\n赛事日期（正赛）\n来源：https://www
+ .tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-d
+ ates-of-the-season-868131.html
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270201
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:61d9bea260c8668c6dc6ae06d40a5f9c@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 四大满贯｜法网
+DESCRIPTION:Roland-Garros\n赛事日期（正赛）\n来源：https://www.t
+ ennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dat
+ es-of-the-season-868131.html
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270607
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:823b606f9c9538134fc464de2f88bc2f@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 四大满贯｜温网
+DESCRIPTION:Wimbledon\n赛事日期（正赛）\n来源：https://www.tenni
+ smajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-o
+ f-the-season-868131.html
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270712
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e7533d56c1730383ce520899c5a1d5a6@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 四大满贯｜美网
+DESCRIPTION:US Open\n赛事日期（正赛）\n来源：https://www.tennism
+ ajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-
+ the-season-868131.html
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270913
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,124 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Personal Tennis Calendar//ZH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ATP 1000
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+BEGIN:VEVENT
+UID:c6270ba7234e124c0c9ade18fc8d1fd0@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 ATP 1000｜印第安维尔斯大师赛（开赛）
+DESCRIPTION:Indian Wells\n仅已知开赛日期，结束日期待核实。\
+ n来源：https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-
+ the-tournaments-and-dates-of-the-season-868131.html
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f231f57b09b35cab861a4e2d3c5e6467@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 ATP 1000｜迈阿密大师赛（开赛）
+DESCRIPTION:Miami Open\n仅已知开赛日期，结束日期待核实。\n
+ 来源：https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-t
+ he-tournaments-and-dates-of-the-season-868131.html
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:7ecacaf1d70a22e91b27652da290d58d@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 ATP 1000｜蒙特卡洛大师赛（开赛）
+DESCRIPTION:Monte-Carlo Masters\n仅已知开赛日期，结束日期待核
+ 实。\n来源：https://www.tennismajors.com/atp/atp-and-wta-2027-calenda
+ rs-all-the-tournaments-and-dates-of-the-season-868131.html
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:8922cbbde233a92655278dac290f028f@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 ATP 1000｜马德里大师赛（开赛）
+DESCRIPTION:Madrid Open\n仅已知开赛日期，结束日期待核实。\n
+ 来源：https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-t
+ he-tournaments-and-dates-of-the-season-868131.html
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:d5798452f5231f49ba138b06c320a0eb@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 ATP 1000｜罗马大师赛（开赛）
+DESCRIPTION:Italian Open\n仅已知开赛日期，结束日期待核实。\
+ n来源：https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-
+ the-tournaments-and-dates-of-the-season-868131.html
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:c6cb71b96e1af6424de38b2664d1406a@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 ATP 1000｜加拿大大师赛（开赛）
+DESCRIPTION:Canadian Open\n仅已知开赛日期，结束日期待核实。
+ \n来源：https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all
+ -the-tournaments-and-dates-of-the-season-868131.html
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:db399763508e451c447c73ac8f2bb2ea@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 ATP 1000｜辛辛那提大师赛（开赛）
+DESCRIPTION:Cincinnati Open\n仅已知开赛日期，结束日期待核实
+ 。\n来源：https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-
+ all-the-tournaments-and-dates-of-the-season-868131.html
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:c1ee8adfe96581b1ae21982ffd260ddc@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 ATP 1000｜上海大师赛（开赛）
+DESCRIPTION:Shanghai Masters\n仅已知开赛日期，结束日期待核实
+ 。\n来源：https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-
+ all-the-tournaments-and-dates-of-the-season-868131.html
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:153e3fadbb0cb01b350d757eb7afc51a@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 ATP 1000｜巴黎大师赛（开赛）
+DESCRIPTION:Paris Masters\n仅已知开赛日期，结束日期待核实。
+ \n来源：https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all
+ -the-tournaments-and-dates-of-the-season-868131.html
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,116 @@
+# category|start|end inclusive (optional)|Chinese name|English name
+slam|01-17|01-31|澳网|Australian Open
+slam|05-23|06-06|法网|Roland-Garros
+slam|06-28|07-11|温网|Wimbledon
+slam|08-29|09-12|美网|US Open
+atp1000|03-03||印第安维尔斯大师赛|Indian Wells
+atp1000|03-17||迈阿密大师赛|Miami Open
+atp1000|04-04||蒙特卡洛大师赛|Monte-Carlo Masters
+atp1000|04-21||马德里大师赛|Madrid Open
+atp1000|05-05||罗马大师赛|Italian Open
+atp1000|08-01||加拿大大师赛|Canadian Open
+atp1000|08-12||辛辛那提大师赛|Cincinnati Open
+atp1000|10-06||上海大师赛|Shanghai Masters
+atp1000|11-01||巴黎大师赛|Paris Masters
+atp500|02-08||达拉斯公开赛|Dallas Open
+atp500|02-08||鹿特丹公开赛|Rotterdam
+atp500|02-15||多哈公开赛|Qatar Open
+atp500|02-15||里约公开赛|Rio Open
+atp500|02-22||墨西哥公开赛|Mexican Open
+atp500|02-22||迪拜公开赛|Dubai Tennis Championships
+atp500|04-12||巴塞罗那公开赛|Barcelona Open
+atp500|04-12||慕尼黑公开赛|BMW Open
+atp500|05-16||汉堡公开赛|Hamburg Open
+atp500|06-14||哈雷公开赛|Halle Open
+atp500|06-14||女王杯|Queen's Club Championships
+atp500|07-26||华盛顿公开赛|Washington Open
+atp500|09-29||东京公开赛|Japan Open
+atp500|09-29||中国网球公开赛|China Open
+atp500|10-25||巴塞尔室内赛|Swiss Indoors
+atp500|10-25||维也纳公开赛|Erste Bank Open
+atp250|01-04||布里斯班公开赛|Brisbane International
+atp250|01-04||香港公开赛|Hong Kong Open
+atp250|01-11||阿德莱德公开赛|Adelaide International
+atp250|01-11||奥克兰公开赛|ASB Classic
+atp250|02-01||蒙彼利埃公开赛|Open Occitanie
+atp250|02-08||阿根廷公开赛|Argentina Open
+atp250|02-15||德尔雷海滩公开赛|Delray Beach Open
+atp250|02-22||智利公开赛|Chile Open
+atp250|03-29||布加勒斯特公开赛|Romanian Open
+atp250|03-29||休斯敦红土赛|US Men's Clay Court Championships
+atp250|03-29||马拉喀什公开赛|Grand Prix Hassan II
+atp250|05-16||日内瓦公开赛|Geneva Open
+atp250|06-07||斯海尔托亨博斯公开赛|Libema Open
+atp250|06-07||斯图加特公开赛|Stuttgart Open
+atp250|06-20||马略卡公开赛|Mallorca Championships
+atp250|06-21||伊斯特本公开赛|Eastbourne Open
+atp250|07-12||瑞典公开赛|Swedish Open
+atp250|07-12||格施塔德公开赛|Swiss Open
+atp250|07-12||乌马格公开赛|Croatia Open
+atp250|07-19||基茨比厄尔公开赛|Austrian Open
+atp250|07-19||埃斯托里尔公开赛|Estoril Open
+atp250|07-26||洛斯卡沃斯公开赛|Los Cabos Open
+atp250|08-22||温斯顿塞勒姆公开赛|Winston-Salem Open
+atp250|09-22||成都公开赛|Chengdu Open
+atp250|09-22||杭州公开赛|Hangzhou Open
+atp250|10-18||阿拉木图公开赛|Almaty Open
+atp250|10-18||斯德哥尔摩公开赛|Stockholm Open
+atp250|10-18||里昂公开赛|Open Parc Lyon
+atp250|11-07||布鲁塞尔欧洲公开赛|European Open
+wta1000|02-07||多哈公开赛|Qatar Open
+wta1000|02-14||迪拜公开赛|Dubai Tennis Championships
+wta1000|03-03||印第安维尔斯公开赛|Indian Wells
+wta1000|03-16||迈阿密公开赛|Miami Open
+wta1000|04-20||马德里公开赛|Madrid Open
+wta1000|05-04||罗马公开赛|Italian Open
+wta1000|08-01||加拿大公开赛|Canadian Open
+wta1000|08-12||辛辛那提公开赛|Cincinnati Open
+wta1000|09-29||中国网球公开赛|China Open
+wta1000|10-11||武汉公开赛|Wuhan Open
+wta500|01-03||布里斯班公开赛|Brisbane International
+wta500|01-11||阿德莱德公开赛|Adelaide International
+wta500|01-31||阿布扎比公开赛|Abu Dhabi Open
+wta500|02-22||梅里达公开赛|Merida Open
+wta500|03-29||查尔斯顿公开赛|Charleston Open
+wta500|04-05||林茨公开赛|Upper Austria Ladies Linz
+wta500|04-12||斯图加特公开赛|Stuttgart Open
+wta500|05-16||斯特拉斯堡公开赛|Internationaux de Strasbourg
+wta500|06-07||女王杯|Queen's Club Championships
+wta500|06-14||柏林公开赛|Berlin Open
+wta500|06-20||巴特洪堡公开赛|Bad Homburg Open
+wta500|06-21||伊斯特本公开赛|Eastbourne Open
+wta500|07-26||华盛顿公开赛|Washington Open
+wta500|08-22||蒙特雷公开赛|Monterrey Open
+wta500|09-12||瓜达拉哈拉公开赛|Guadalajara Open
+wta500|09-20||新加坡公开赛|Singapore Open
+wta500|10-18||宁波公开赛|Ningbo Open
+wta500|10-25||东京泛太平洋公开赛|Pan Pacific Open
+wta250|01-04||奥克兰公开赛|ASB Classic
+wta250|01-11||霍巴特公开赛|Hobart International
+wta250|01-31||特兰西瓦尼亚公开赛|Transylvania Open
+wta250|01-31||俄斯特拉发公开赛|Ostrava Open
+wta250|02-22||奥斯汀公开赛|ATX Open
+wta250|03-29||波哥大公开赛|Copa Colsanitas
+wta250|04-12||鲁昂公开赛|Open de Rouen
+wta250|04-27||拉巴特公开赛|Morocco Open
+wta250|06-07||斯海尔托亨博斯公开赛|Libema Open
+wta250|06-14||诺丁汉公开赛|Nottingham Open
+wta250|07-12||汉堡公开赛|Hamburg Open
+wta250|07-12||雅典公开赛|Athens Open
+wta250|07-19||雅西公开赛|Iasi Open
+wta250|07-19||布拉格公开赛|Prague Open
+wta250|07-26||孟菲斯公开赛|Memphis Classic
+wta250|09-13||圣保罗公开赛|SP Open
+wta250|09-20||韩国公开赛|Korea Open
+wta250|10-18||大阪公开赛|Japan Women's Open
+wta250|10-25||广州公开赛|Guangzhou Open
+wta250|11-01||香港公开赛|Hong Kong Open
+wta250|11-01||马尼拉公开赛|Philippine Women's Open
+special|01-01||联合杯|United Cup
+special|02-05||戴维斯杯资格赛第一轮|Davis Cup qualifiers 1
+special|09-17||戴维斯杯资格赛第二轮|Davis Cup qualifiers 2
+special|09-24|09-26|拉沃尔杯|Laver Cup
+special|11-14||ATP年终总决赛|Nitto ATP Finals
+special|11-08||WTA年终总决赛（赛周）|WTA Finals
+special|11-22||戴维斯杯总决赛（赛周）|Davis Cup Final 8
+special|12-13||ATP新生力量总决赛（赛周）|Next Gen ATP Finals

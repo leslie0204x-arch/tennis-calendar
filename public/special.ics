@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Personal Tennis Calendar//ZH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:重要赛事
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+BEGIN:VEVENT
+UID:8750fb413be93be22c5c699de2952496@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 重要赛事｜联合杯（开赛）
+DESCRIPTION:United Cup\n仅已知开赛日期，结束日期待核实。\n
+ 来源：https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-t
+ he-tournaments-and-dates-of-the-season-868131.html
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:d32984ee4f1529ecea287c7cd5d63917@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 重要赛事｜戴维斯杯资格赛第一轮（开赛）
+DESCRIPTION:Davis Cup qualifiers 1\n仅已知开赛日期，结束日期待
+ 核实。\n来源：https://www.tennismajors.com/atp/atp-and-wta-2027-cale
+ ndars-all-the-tournaments-and-dates-of-the-season-868131.html
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:11cc406c242650c794ac16a845b5372f@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 重要赛事｜戴维斯杯资格赛第二轮（开赛）
+DESCRIPTION:Davis Cup qualifiers 2\n仅已知开赛日期，结束日期待
+ 核实。\n来源：https://www.tennismajors.com/atp/atp-and-wta-2027-cale
+ ndars-all-the-tournaments-and-dates-of-the-season-868131.html
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:326aee314982e061794d63e0236025c8@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 重要赛事｜拉沃尔杯
+DESCRIPTION:Laver Cup\n赛事日期（正赛）\n来源：https://www.tenni
+ smajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-o
+ f-the-season-868131.html
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:970ee307562ca1eba27b037d9d519202@tennis-calendar
+DTSTAMP:20261219T023606Z
+SEQUENCE:0
+SUMMARY:🎾 重要赛事｜WTA年终总决赛（赛周）（开赛）
+DESCRIPTION:WTA Finals\n仅已知开赛日期，结束日期待核实。\n
+ 来源：https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-t
+ he-tournaments-and-dates-of-the-season-868131.html
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:36a8d7361d70bd5ca97a1ebabc011ab2@tennis-calendar
+DTSTAMP:20261219T023524Z
+SEQUENCE:0
+SUMMARY:🎾 重要赛事｜ATP年终总决赛（开赛）
+DESCRIPTION:Nitto ATP Finals\n仅已知开赛日期，结束日期待核实
+ 。\n来源：https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-
+ all-the-tournaments-and-dates-of-the-season-868131.html
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e0af956b540c2ef6a9b746c96be7ed60@tennis-calendar
+DTSTAMP:20261219T023606Z
+SEQUENCE:0
+SUMMARY:🎾 重要赛事｜戴维斯杯总决赛（赛周）（开赛）
+DESCRIPTION:Davis Cup Final 8\n仅已知开赛日期，结束日期待核
+ 实。\n来源：https://www.tennismajors.com/atp/atp-and-wta-2027-calenda
+ rs-all-the-tournaments-and-dates-of-the-season-868131.html
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a4c1ad1a913d7cccd437829e52106b22@tennis-calendar
+DTSTAMP:20261219T023606Z
+SEQUENCE:0
+SUMMARY:🎾 重要赛事｜ATP新生力量总决赛（赛周）（开赛
+ ）
+DESCRIPTION:Next Gen ATP Finals\n仅已知开赛日期，结束日期待核
+ 实。\n来源：https://www.tennismajors.com/atp/atp-and-wta-2027-calenda
+ rs-all-the-tournaments-and-dates-of-the-season-868131.html
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+URL:https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tou
+ rnaments-and-dates-of-the-season-868131.html
+END:VEVENT
+END:VCALENDAR
