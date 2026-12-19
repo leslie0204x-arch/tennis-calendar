@@ -1,0 +1,15 @@
+{
+  "players": [],
+  "levels": [
+    "slam",
+    "1000"
+  ],
+  "rounds": [
+    "semifinal",
+    "final"
+  ],
+  "reminders_minutes": [
+    1440,
+    30
+  ]
+}
