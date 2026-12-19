@@ -1,0 +1,942 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TennisData//Tennis schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Tennis by the numbers. ATP\, WTA and ITF tournament dates and
+  the order of play\, updated daily. https://tennisdata.io/schedule
+NAME:TennisData · ATP Tour
+X-WR-CALNAME:ATP 男子巡回赛
+COLOR:greenyellow
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-APPLE-CALENDAR-COLOR:#DCF53B
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+SUMMARY:◎ Almaty Open 2026
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261026
+DTSTAMP:20261219T031444Z
+UID:tournament-2026-almaty@tennisdata.io
+DESCRIPTION:ATP 250 · Indoor\n\nDraw and results: https://tennisdata.io/t
+ ournaments/2026-almaty\n\nTennisData · Tennis by the numbers
+LOCATION:Almaty
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2026-almaty
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ BNP Paribas Fortis European Open 2026
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261026
+DTSTAMP:20261219T031444Z
+UID:tournament-2026-brussels@tennisdata.io
+DESCRIPTION:ATP 250 · Indoor\n\nDraw and results: https://tennisdata.io/t
+ ournaments/2026-brussels\n\nTennisData · Tennis by the numbers
+LOCATION:Brussels
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2026-brussels
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Grand Prix Auvergne-Rhone-Alpes 2026
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261026
+DTSTAMP:20261219T031444Z
+UID:tournament-2026-lyon@tennisdata.io
+DESCRIPTION:ATP 250 · Hard\n\nDraw and results: https://tennisdata.io/tou
+ rnaments/2026-lyon\n\nTennisData · Tennis by the numbers
+LOCATION:Lyon
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2026-lyon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Erste Bank Open 2026
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261102
+DTSTAMP:20261219T031444Z
+UID:tournament-2026-vienna@tennisdata.io
+DESCRIPTION:ATP 500 · Hard\n\nDraw and results: https://tennisdata.io/tou
+ rnaments/2026-vienna\n\nTennisData · Tennis by the numbers
+LOCATION:Vienna
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2026-vienna
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Swiss Indoors Basel 2026
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261102
+DTSTAMP:20261219T031444Z
+UID:tournament-2026-basel@tennisdata.io
+DESCRIPTION:ATP 500 · Hard\n\nDraw and results: https://tennisdata.io/tou
+ rnaments/2026-basel\n\nTennisData · Tennis by the numbers
+LOCATION:Basel
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2026-basel
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Rolex Paris Masters 2026
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261109
+DTSTAMP:20261219T031444Z
+UID:tournament-2026-paris@tennisdata.io
+DESCRIPTION:ATP 1000 · Hard\n\nDraw and results: https://tennisdata.io/to
+ urnaments/2026-paris\n\nTennisData · Tennis by the numbers
+LOCATION:Paris
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2026-paris
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Bybit Stockholm Open 2026
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261115
+DTSTAMP:20261219T031444Z
+UID:tournament-2026-stockholm@tennisdata.io
+DESCRIPTION:ATP 250 · Hard\n\nDraw and results: https://tennisdata.io/tou
+ rnaments/2026-stockholm\n\nTennisData · Tennis by the numbers
+LOCATION:Stockholm
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2026-stockholm
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Nitto ATP Finals 2026
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261123
+DTSTAMP:20261219T031444Z
+UID:tournament-2026-nitto-atp-finals@tennisdata.io
+DESCRIPTION:ATP Finals · Indoor\n\nDraw and results: https://tennisdata.i
+ o/tournaments/2026-nitto-atp-finals\n\nTennisData · Tennis by the numbers
+LOCATION:Turin
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2026-nitto-atp-finals
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Next Gen ATP Finals 2026
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261214
+DTSTAMP:20261219T031444Z
+UID:tournament-2026-atp-next-gen-finals-reggio-calabria@tennisdata.io
+DESCRIPTION:ATP Finals · Indoor\n\nDraw and results: https://tennisdata.i
+ o/tournaments/2026-atp-next-gen-finals-reggio-calabria\n\nTennisData · Te
+ nnis by the numbers
+LOCATION:Reggio Calabria
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2026-atp-next-gen-finals-reggio-cala
+ bria
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Brisbane International 2027
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270111
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-brisbane@tennisdata.io
+DESCRIPTION:ATP 250 · Hard\nDefending champion: Daniil Medvedev\n\nDraw a
+ nd results: https://tennisdata.io/tournaments/2027-brisbane\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Brisbane
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-brisbane
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Hong Kong Tennis Open 2027
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270111
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-hong-kong@tennisdata.io
+DESCRIPTION:ATP 250 · Hard\nDefending champion: Alexander Bublik\n\nDraw 
+ and results: https://tennisdata.io/tournaments/2027-hong-kong\n\nTennisDat
+ a · Tennis by the numbers
+LOCATION:Hong Kong
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-hong-kong
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ ASB Classic 2027
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270117
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-auckland@tennisdata.io
+DESCRIPTION:ATP 250 · Hard\nDefending champion: Jakub Mensik\n\nDraw and 
+ results: https://tennisdata.io/tournaments/2027-auckland\n\nTennisData · 
+ Tennis by the numbers
+LOCATION:Auckland
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-auckland
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Adelaide International 2027
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270117
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-adelaide@tennisdata.io
+DESCRIPTION:ATP 250 · Hard\nDefending champion: Tomas Machac\n\nDraw and 
+ results: https://tennisdata.io/tournaments/2027-adelaide\n\nTennisData · 
+ Tennis by the numbers
+LOCATION:Adelaide
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-adelaide
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ 澳大利亚网球公开赛 2027
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270201
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-australian-open@tennisdata.io
+DESCRIPTION:Grand Slam · Hard\nDefending champion: Carlos Alcaraz\n\nDraw
+  and results: https://tennisdata.io/tournaments/2027-australian-open\n\nTe
+ nnisData · Tennis by the numbers
+LOCATION:Melbourne
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-australian-open
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ 澳大利亚网球公开赛 2027
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270201
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-wta-australian-open@tennisdata.io
+DESCRIPTION:Grand Slam · Hard\nDefending champion: Elena Rybakina\n\nDraw
+  and results: https://tennisdata.io/tournaments/2027-wta-australian-open\n
+ \nTennisData · Tennis by the numbers
+LOCATION:Melbourne
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-australian-open
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Open Occitanie 2027
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270208
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-montpellier@tennisdata.io
+DESCRIPTION:ATP 250 · Indoor\nDefending champion: Felix Auger-Aliassime\n
+ \nDraw and results: https://tennisdata.io/tournaments/2027-montpellier\n\n
+ TennisData · Tennis by the numbers
+LOCATION:Montpellier
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-montpellier
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Argentina Open 2027
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270215
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-buenos-aires@tennisdata.io
+DESCRIPTION:ATP 250 · Clay\nDefending champion: Francisco Cerundolo\n\nDr
+ aw and results: https://tennisdata.io/tournaments/2027-buenos-aires\n\nTen
+ nisData · Tennis by the numbers
+LOCATION:Buenos Aires
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-buenos-aires
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Dallas Open 2027
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270215
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-dallas@tennisdata.io
+DESCRIPTION:ATP 500 · Indoor\nDefending champion: Ben Shelton\n\nDraw and
+  results: https://tennisdata.io/tournaments/2027-dallas\n\nTennisData · T
+ ennis by the numbers
+LOCATION:Dallas
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-dallas
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Rotterdam Open 2027
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270215
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-rotterdam@tennisdata.io
+DESCRIPTION:ATP 500 · Indoor\nDefending champion: Alex de Minaur\n\nDraw 
+ and results: https://tennisdata.io/tournaments/2027-rotterdam\n\nTennisDat
+ a · Tennis by the numbers
+LOCATION:Rotterdam
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-rotterdam
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Delray Beach Open 2027
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270222
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-delray-beach@tennisdata.io
+DESCRIPTION:ATP 250 · Hard\nDefending champion: Sebastian Korda\n\nDraw a
+ nd results: https://tennisdata.io/tournaments/2027-delray-beach\n\nTennisD
+ ata · Tennis by the numbers
+LOCATION:Delray Beach
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-delray-beach
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Qatar Open 2027
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270221
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-doha@tennisdata.io
+DESCRIPTION:ATP 500 · Hard\nDefending champion: Carlos Alcaraz\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-doha\n\nTennisData · Te
+ nnis by the numbers
+LOCATION:Doha
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-doha
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Rio Open 2027
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270222
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-rio-de-janeiro@tennisdata.io
+DESCRIPTION:ATP 500 · Clay\nDefending champion: Tomas Martin Etcheverry\n
+ \nDraw and results: https://tennisdata.io/tournaments/2027-rio-de-janeiro
+ \n\nTennisData · Tennis by the numbers
+LOCATION:Rio de Janeiro
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-rio-de-janeiro
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Chile Open 2027
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270301
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-santiago@tennisdata.io
+DESCRIPTION:ATP 250 · Clay\nDefending champion: Luciano Darderi\n\nDraw a
+ nd results: https://tennisdata.io/tournaments/2027-santiago\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Santiago
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-santiago
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Dubai Tennis Championships 2027
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270228
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-dubai@tennisdata.io
+DESCRIPTION:ATP 500 · Hard\nDefending champion: Stefanos Tsitsipas\n\nDra
+ w and results: https://tennisdata.io/tournaments/2027-dubai\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Dubai
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-dubai
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Mexican Open 2027
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270301
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-acapulco@tennisdata.io
+DESCRIPTION:ATP 500 · Hard\nDefending champion: Flavio Cobolli\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-acapulco\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Acapulco
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-acapulco
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Indian Wells Open 2027
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270315
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-indian-wells@tennisdata.io
+DESCRIPTION:ATP 1000 · Hard\nDefending champion: Jannik Sinner\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-indian-wells\n\nTennisDa
+ ta · Tennis by the numbers
+LOCATION:Indian Wells
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-indian-wells
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Miami Open 2027
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270329
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-miami@tennisdata.io
+DESCRIPTION:ATP 1000 · Hard\nDefending champion: Jannik Sinner\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-miami\n\nTennisData · T
+ ennis by the numbers
+LOCATION:Miami
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-miami
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Grand Prix Hassan II 2027
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270405
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-marrakech@tennisdata.io
+DESCRIPTION:ATP 250 · Clay\nDefending champion: Rafael Jodar\n\nDraw and 
+ results: https://tennisdata.io/tournaments/2027-marrakech\n\nTennisData ·
+  Tennis by the numbers
+LOCATION:Marrakech
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-marrakech
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Tiriac Open 2027
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270405
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-bucharest@tennisdata.io
+DESCRIPTION:ATP 250 · Clay\nDefending champion: Mariano Navone\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-bucharest\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Bucharest
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-bucharest
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ U.S. Men's Clay Court Championship 2027
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270405
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-houston@tennisdata.io
+DESCRIPTION:ATP 250 · Clay\nDefending champion: Tommy Paul\n\nDraw and re
+ sults: https://tennisdata.io/tournaments/2027-houston\n\nTennisData · Ten
+ nis by the numbers
+LOCATION:Houston
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-houston
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Monte-Carlo Masters 2027
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270412
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-monte-carlo@tennisdata.io
+DESCRIPTION:ATP 1000 · Clay\nDefending champion: Jannik Sinner\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-monte-carlo\n\nTennisDat
+ a · Tennis by the numbers
+LOCATION:Monte-Carlo
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-monte-carlo
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ BMW Open 2027
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270419
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-munich@tennisdata.io
+DESCRIPTION:ATP 500 · Clay\nDefending champion: Ben Shelton\n\nDraw and r
+ esults: https://tennisdata.io/tournaments/2027-munich\n\nTennisData · Ten
+ nis by the numbers
+LOCATION:Munich
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-munich
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Barcelona Open 2027
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270419
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-barcelona@tennisdata.io
+DESCRIPTION:ATP 500 · Clay\nDefending champion: Arthur Fils\n\nDraw and r
+ esults: https://tennisdata.io/tournaments/2027-barcelona\n\nTennisData · 
+ Tennis by the numbers
+LOCATION:Barcelona
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-barcelona
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Madrid Open 2027
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270503
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-madrid@tennisdata.io
+DESCRIPTION:ATP 1000 · Clay\nDefending champion: Jannik Sinner\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-madrid\n\nTennisData · 
+ Tennis by the numbers
+LOCATION:Madrid
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Italian Open 2027
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270517
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-rome@tennisdata.io
+DESCRIPTION:ATP 1000 · Clay\nDefending champion: Jannik Sinner\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-rome\n\nTennisData · Te
+ nnis by the numbers
+LOCATION:Rome
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-rome
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Geneva Open 2027
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270523
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-geneva@tennisdata.io
+DESCRIPTION:ATP 250 · Clay\nDefending champion: Learner Tien\n\nDraw and 
+ results: https://tennisdata.io/tournaments/2027-geneva\n\nTennisData · Te
+ nnis by the numbers
+LOCATION:Geneva
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-geneva
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Hamburg Open 2027
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270523
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-hamburg@tennisdata.io
+DESCRIPTION:ATP 500 · Clay\nDefending champion: Ignacio Buse\n\nDraw and 
+ results: https://tennisdata.io/tournaments/2027-hamburg\n\nTennisData · T
+ ennis by the numbers
+LOCATION:Hamburg
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-hamburg
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ 法国网球公开赛 2027
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270607
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-roland-garros@tennisdata.io
+DESCRIPTION:Grand Slam · Clay\nDefending champion: Alexander Zverev\n\nDr
+ aw and results: https://tennisdata.io/tournaments/2027-roland-garros\n\nTe
+ nnisData · Tennis by the numbers
+LOCATION:Paris
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-roland-garros
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ 法国网球公开赛 2027
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270607
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-wta-french-open@tennisdata.io
+DESCRIPTION:Grand Slam · Clay\nDefending champion: Mirra Andreeva\n\nDraw
+  and results: https://tennisdata.io/tournaments/2027-wta-french-open\n\nTe
+ nnisData · Tennis by the numbers
+LOCATION:Paris
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-french-open
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Libéma Open 2027
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270614
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-s-hertogenbosch@tennisdata.io
+DESCRIPTION:ATP 250 · Grass\nDefending champion: Kamil Majchrzak\n\nDraw 
+ and results: https://tennisdata.io/tournaments/2027-s-hertogenbosch\n\nTen
+ nisData · Tennis by the numbers
+LOCATION:'s-Hertogenbosch
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-s-hertogenbosch
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Stuttgart Open 2027
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270614
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-stuttgart@tennisdata.io
+DESCRIPTION:ATP 250 · Grass\nDefending champion: Ben Shelton\n\nDraw and 
+ results: https://tennisdata.io/tournaments/2027-stuttgart\n\nTennisData ·
+  Tennis by the numbers
+LOCATION:Stuttgart
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-stuttgart
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Halle Open 2027
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270621
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-halle@tennisdata.io
+DESCRIPTION:ATP 500 · Grass\nDefending champion: Frances Tiafoe\n\nDraw a
+ nd results: https://tennisdata.io/tournaments/2027-halle\n\nTennisData · 
+ Tennis by the numbers
+LOCATION:Halle
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-halle
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Queen's Club Championships 2027
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270621
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-london@tennisdata.io
+DESCRIPTION:ATP 500 · Grass\nDefending champion: Francisco Cerundolo\n\nD
+ raw and results: https://tennisdata.io/tournaments/2027-london\n\nTennisDa
+ ta · Tennis by the numbers
+LOCATION:London
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-london
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Vanda Pharmaceuticals Mallorca Championships 2027
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270627
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-mallorca@tennisdata.io
+DESCRIPTION:ATP 250 · Grass\nDefending champion: Alejandro Davidovich Fok
+ ina\n\nDraw and results: https://tennisdata.io/tournaments/2027-mallorca\n
+ \nTennisData · Tennis by the numbers
+LOCATION:Mallorca
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-mallorca
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Lexus Eastbourne Open 2027
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270627
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-eastbourne@tennisdata.io
+DESCRIPTION:ATP 250 · Grass\nDefending champion: Zizou Bergs\n\nDraw and 
+ results: https://tennisdata.io/tournaments/2027-eastbourne\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Eastbourne
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-eastbourne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ 温布尔登网球锦标赛 2027
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270712
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-wimbledon@tennisdata.io
+DESCRIPTION:Grand Slam · Grass\nDefending champion: Jannik Sinner\n\nDraw
+  and results: https://tennisdata.io/tournaments/2027-wimbledon\n\nTennisDa
+ ta · Tennis by the numbers
+LOCATION:London
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wimbledon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ 温布尔登网球锦标赛 2027
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270712
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-wta-wimbledon@tennisdata.io
+DESCRIPTION:Grand Slam · Grass\nDefending champion: Linda Noskova\n\nDraw
+  and results: https://tennisdata.io/tournaments/2027-wta-wimbledon\n\nTenn
+ isData · Tennis by the numbers
+LOCATION:London
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-wimbledon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ EFG Swiss Open Gstaad 2027
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270719
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-gstaad@tennisdata.io
+DESCRIPTION:ATP 250 · Clay\nDefending champion: Stefanos Tsitsipas\n\nDra
+ w and results: https://tennisdata.io/tournaments/2027-gstaad\n\nTennisData
+  · Tennis by the numbers
+LOCATION:Gstaad
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-gstaad
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Nordea Open 2027
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270719
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-bastad@tennisdata.io
+DESCRIPTION:ATP 250 · Clay\nDefending champion: Andrey Rublev\n\nDraw and
+  results: https://tennisdata.io/tournaments/2027-bastad\n\nTennisData · T
+ ennis by the numbers
+LOCATION:Bastad
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-bastad
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Plava Laguna Croatia Open Umag 2027
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270719
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-umag@tennisdata.io
+DESCRIPTION:ATP 250 · Clay\nDefending champion: Daniel Merida\n\nDraw and
+  results: https://tennisdata.io/tournaments/2027-umag\n\nTennisData · Ten
+ nis by the numbers
+LOCATION:Umag
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-umag
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Generali Open 2027
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270725
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-kitzbuhel@tennisdata.io
+DESCRIPTION:ATP 250 · Clay\nDefending champion: Quentin Halys\n\nDraw and
+  results: https://tennisdata.io/tournaments/2027-kitzbuhel\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Kitzbuhel
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-kitzbuhel
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Millennium Estoril Open 2027
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270726
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-estoril@tennisdata.io
+DESCRIPTION:ATP 250 · Clay\nDefending champion: Luca Van Assche\n\nDraw a
+ nd results: https://tennisdata.io/tournaments/2027-estoril\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Estoril
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-estoril
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Mifel Tennis Open by Telcel Oppo 2027
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270801
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-los-cabos@tennisdata.io
+DESCRIPTION:ATP 250 · Hard\nDefending champion: Arthur Gea\n\nDraw and re
+ sults: https://tennisdata.io/tournaments/2027-los-cabos\n\nTennisData · T
+ ennis by the numbers
+LOCATION:Los Cabos
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-los-cabos
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Mubadala DC Open 2027
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270802
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-washington@tennisdata.io
+DESCRIPTION:ATP 500 · Hard\nDefending champion: Taylor Fritz\n\nDraw and 
+ results: https://tennisdata.io/tournaments/2027-washington\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Washington
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-washington
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ National Bank Open 2027
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270813
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-toronto@tennisdata.io
+DESCRIPTION:ATP 1000 · Hard\n\nDraw and results: https://tennisdata.io/to
+ urnaments/2027-toronto\n\nTennisData · Tennis by the numbers
+LOCATION:Toronto
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-toronto
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Cincinnati Open 2027
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270823
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-cincinnati@tennisdata.io
+DESCRIPTION:ATP 1000 · Hard\nDefending champion: Arthur Fils\n\nDraw and 
+ results: https://tennisdata.io/tournaments/2027-cincinnati\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Cincinnati
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-cincinnati
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Winston-Salem Open 2027
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270829
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-winston-salem@tennisdata.io
+DESCRIPTION:ATP 250 · Hard\nDefending champion: Ignacio Buse\n\nDraw and 
+ results: https://tennisdata.io/tournaments/2027-winston-salem\n\nTennisDat
+ a · Tennis by the numbers
+LOCATION:Winston-Salem
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-winston-salem
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ 美国网球公开赛 2027
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270913
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-us-open@tennisdata.io
+DESCRIPTION:Grand Slam · Hard\nDefending champion: Alexander Zverev\n\nDr
+ aw and results: https://tennisdata.io/tournaments/2027-us-open\n\nTennisDa
+ ta · Tennis by the numbers
+LOCATION:New York
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-us-open
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ 美国网球公开赛 2027
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270913
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-wta-us-open@tennisdata.io
+DESCRIPTION:Grand Slam · Hard\nDefending champion: Elena Rybakina\n\nDraw
+  and results: https://tennisdata.io/tournaments/2027-wta-us-open\n\nTennis
+ Data · Tennis by the numbers
+LOCATION:New York
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-us-open
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ AITO Hangzhou Open 2027
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270929
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-hangzhou@tennisdata.io
+DESCRIPTION:ATP 250 · Hard\nDefending champion: Daniil Medvedev\n\nDraw a
+ nd results: https://tennisdata.io/tournaments/2027-hangzhou\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Hangzhou
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-hangzhou
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Chengdu Open 2027
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270929
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-chengdu@tennisdata.io
+DESCRIPTION:ATP 250 · Hard\nDefending champion: Alejandro Davidovich Foki
+ na\n\nDraw and results: https://tennisdata.io/tournaments/2027-chengdu\n\n
+ TennisData · Tennis by the numbers
+LOCATION:Chengdu
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-chengdu
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ China Open 2027
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271006
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-beijing@tennisdata.io
+DESCRIPTION:ATP 500 · Hard\nDefending champion: Novak Djokovic\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-beijing\n\nTennisData ·
+  Tennis by the numbers
+LOCATION:Beijing
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-beijing
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Kinoshita Group Japan Open Tennis Championships 2027
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271006
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-tokyo@tennisdata.io
+DESCRIPTION:ATP 500 · Hard\nDefending champion: Carlos Alcaraz\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-tokyo\n\nTennisData · T
+ ennis by the numbers
+LOCATION:Tokyo
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-tokyo
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Rolex Shanghai Masters 2027
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271018
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-shanghai@tennisdata.io
+DESCRIPTION:ATP 1000 · Hard\nDefending champion: Alejandro Davidovich Fok
+ ina\n\nDraw and results: https://tennisdata.io/tournaments/2027-shanghai\n
+ \nTennisData · Tennis by the numbers
+LOCATION:Shanghai
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-shanghai
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Almaty Open 2027
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271025
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-almaty@tennisdata.io
+DESCRIPTION:ATP 250 · Indoor\nDefending champion: Daniil Medvedev\n\nDraw
+  and results: https://tennisdata.io/tournaments/2027-almaty\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Almaty
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-almaty
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Bybit Stockholm Open 2027
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271025
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-stockholm@tennisdata.io
+DESCRIPTION:ATP 250 · Indoor\nDefending champion: Taylor Fritz\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-stockholm\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Stockholm
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-stockholm
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Grand Prix Auvergne-Rhone-Alpes 2027
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271025
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-lyon@tennisdata.io
+DESCRIPTION:ATP 250 · Indoor\nDefending champion: Lorenzo Musetti\n\nDraw
+  and results: https://tennisdata.io/tournaments/2027-lyon\n\nTennisData ·
+  Tennis by the numbers
+LOCATION:Lyon
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-lyon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Erste Bank Open 2027
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271101
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-vienna@tennisdata.io
+DESCRIPTION:ATP 500 · Indoor\nDefending champion: Carlos Alcaraz\n\nDraw 
+ and results: https://tennisdata.io/tournaments/2027-vienna\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Vienna
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-vienna
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Swiss Indoors Basel 2027
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271101
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-basel@tennisdata.io
+DESCRIPTION:ATP 500 · Indoor\nDefending champion: Valentin Vacherot\n\nDr
+ aw and results: https://tennisdata.io/tournaments/2027-basel\n\nTennisData
+  · Tennis by the numbers
+LOCATION:Basel
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-basel
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Rolex Paris Masters 2027
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271108
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-paris@tennisdata.io
+DESCRIPTION:ATP 1000 · Indoor\nDefending champion: Carlos Alcaraz\n\nDraw
+  and results: https://tennisdata.io/tournaments/2027-paris\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Paris
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-paris
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ BNP Paribas Fortis European Open 2027
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271114
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-brussels@tennisdata.io
+DESCRIPTION:ATP 250 · Indoor\nDefending champion: Tallon Griekspoor\n\nDr
+ aw and results: https://tennisdata.io/tournaments/2027-brussels\n\nTennisD
+ ata · Tennis by the numbers
+LOCATION:Brussels
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-brussels
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Nitto ATP Finals 2027
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271122
+DTSTAMP:20261219T031444Z
+UID:tournament-2027-nitto-atp-finals@tennisdata.io
+DESCRIPTION:ATP Finals · Indoor\nDefending champion: Carlos Alcaraz\n\nDr
+ aw and results: https://tennisdata.io/tournaments/2027-nitto-atp-finals\n
+ \nTennisData · Tennis by the numbers
+LOCATION:Turin
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-nitto-atp-finals
+END:VEVENT
+END:VCALENDAR

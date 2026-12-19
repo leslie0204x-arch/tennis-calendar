@@ -1,0 +1,850 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TennisData//Tennis schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Tennis by the numbers. ATP\, WTA and ITF tournament dates and
+  the order of play\, updated daily. https://tennisdata.io/schedule
+NAME:TennisData · WTA Tour
+X-WR-CALNAME:WTA 女子巡回赛
+COLOR:greenyellow
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-APPLE-CALENDAR-COLOR:#DCF53B
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+SUMMARY:◎ Ningbo 2026
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261026
+DTSTAMP:20261219T031445Z
+UID:tournament-2026-wta-ningbo@tennisdata.io
+DESCRIPTION:WTA 500 · Hard\n\nDraw and results: https://tennisdata.io/tou
+ rnaments/2026-wta-ningbo\n\nTennisData · Tennis by the numbers
+LOCATION:Ningbo
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2026-wta-ningbo
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Osaka 2026
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261026
+DTSTAMP:20261219T031445Z
+UID:tournament-2026-wta-osaka@tennisdata.io
+DESCRIPTION:WTA 250 · Hard\n\nDraw and results: https://tennisdata.io/tou
+ rnaments/2026-wta-osaka\n\nTennisData · Tennis by the numbers
+LOCATION:Osaka
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2026-wta-osaka
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Guangzhou 2026
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261102
+DTSTAMP:20261219T031445Z
+UID:tournament-2026-wta-guangzhou@tennisdata.io
+DESCRIPTION:WTA 250 · Hard\n\nDraw and results: https://tennisdata.io/tou
+ rnaments/2026-wta-guangzhou\n\nTennisData · Tennis by the numbers
+LOCATION:Guangzhou
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2026-wta-guangzhou
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Tokyo 2026
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261102
+DTSTAMP:20261219T031445Z
+UID:tournament-2026-wta-tokyo@tennisdata.io
+DESCRIPTION:WTA 500 · Hard\n\nDraw and results: https://tennisdata.io/tou
+ rnaments/2026-wta-tokyo\n\nTennisData · Tennis by the numbers
+LOCATION:Tokyo
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2026-wta-tokyo
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Chennai 2026
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261110
+DTSTAMP:20261219T031445Z
+UID:tournament-2026-wta-chennai@tennisdata.io
+DESCRIPTION:WTA 250 · Hard\n\nDraw and results: https://tennisdata.io/tou
+ rnaments/2026-wta-chennai\n\nTennisData · Tennis by the numbers
+LOCATION:Chennai
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2026-wta-chennai
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Hong Kong 2026
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261109
+DTSTAMP:20261219T031445Z
+UID:tournament-2026-wta-hong-kong@tennisdata.io
+DESCRIPTION:WTA 250 · Hard\n\nDraw and results: https://tennisdata.io/tou
+ rnaments/2026-wta-hong-kong\n\nTennisData · Tennis by the numbers
+LOCATION:Hong Kong
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2026-wta-hong-kong
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ WTA Finals 2026
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261116
+DTSTAMP:20261219T031445Z
+UID:tournament-2026-wta-finals@tennisdata.io
+DESCRIPTION:WTA Finals · Hard\n\nDraw and results: https://tennisdata.io/
+ tournaments/2026-wta-finals\n\nTennisData · Tennis by the numbers
+LOCATION:Indian Wells
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2026-wta-finals
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Brisbane 2027
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270111
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-brisbane@tennisdata.io
+DESCRIPTION:WTA 500 · Hard\nDefending champion: Aryna Sabalenka\n\nDraw a
+ nd results: https://tennisdata.io/tournaments/2027-wta-brisbane\n\nTennisD
+ ata · Tennis by the numbers
+LOCATION:Brisbane
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-brisbane
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Auckland 2027
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270111
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-auckland@tennisdata.io
+DESCRIPTION:WTA 250 · Hard\nDefending champion: Elina Svitolina\n\nDraw a
+ nd results: https://tennisdata.io/tournaments/2027-wta-auckland\n\nTennisD
+ ata · Tennis by the numbers
+LOCATION:Auckland
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-auckland
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Adelaide 2027
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270117
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-adelaide@tennisdata.io
+DESCRIPTION:WTA 500 · Hard\nDefending champion: Mirra Andreeva\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-wta-adelaide\n\nTennisDa
+ ta · Tennis by the numbers
+LOCATION:Adelaide
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-adelaide
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Hobart 2027
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270117
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-hobart@tennisdata.io
+DESCRIPTION:WTA 250 · Hard\nDefending champion: Elisabetta Cocciaretto\n
+ \nDraw and results: https://tennisdata.io/tournaments/2027-wta-hobart\n\nT
+ ennisData · Tennis by the numbers
+LOCATION:Hobart
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-hobart
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ 澳大利亚网球公开赛 2027
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270201
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-australian-open@tennisdata.io
+DESCRIPTION:Grand Slam · Hard\nDefending champion: Carlos Alcaraz\n\nDraw
+  and results: https://tennisdata.io/tournaments/2027-australian-open\n\nTe
+ nnisData · Tennis by the numbers
+LOCATION:Melbourne
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-australian-open
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ 澳大利亚网球公开赛 2027
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270201
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-australian-open@tennisdata.io
+DESCRIPTION:Grand Slam · Hard\nDefending champion: Elena Rybakina\n\nDraw
+  and results: https://tennisdata.io/tournaments/2027-wta-australian-open\n
+ \nTennisData · Tennis by the numbers
+LOCATION:Melbourne
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-australian-open
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Abu Dhabi 2027
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270207
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-abu-dhabi@tennisdata.io
+DESCRIPTION:WTA 500 · Hard\nDefending champion: Sara Bejlek\n\nDraw and r
+ esults: https://tennisdata.io/tournaments/2027-wta-abu-dhabi\n\nTennisData
+  · Tennis by the numbers
+LOCATION:Abu Dhabi
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-abu-dhabi
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Cluj-Napoca 2027
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270207
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-cluj-napoca@tennisdata.io
+DESCRIPTION:WTA 250 · Indoor\nDefending champion: Sorana Cirstea\n\nDraw 
+ and results: https://tennisdata.io/tournaments/2027-wta-cluj-napoca\n\nTen
+ nisData · Tennis by the numbers
+LOCATION:Cluj-Napoca
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-cluj-napoca
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Ostrava 2027
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270207
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-ostrava@tennisdata.io
+DESCRIPTION:WTA 250 · Indoor\nDefending champion: Katie Boulter\n\nDraw a
+ nd results: https://tennisdata.io/tournaments/2027-wta-ostrava\n\nTennisDa
+ ta · Tennis by the numbers
+LOCATION:Ostrava
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-ostrava
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Doha 2027
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270214
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-doha@tennisdata.io
+DESCRIPTION:WTA 1000 · Hard\nDefending champion: Karolina Muchova\n\nDraw
+  and results: https://tennisdata.io/tournaments/2027-wta-doha\n\nTennisDat
+ a · Tennis by the numbers
+LOCATION:Doha
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-doha
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Dubai 2027
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270221
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-dubai@tennisdata.io
+DESCRIPTION:WTA 1000 · Hard\nDefending champion: Jessica Pegula\n\nDraw a
+ nd results: https://tennisdata.io/tournaments/2027-wta-dubai\n\nTennisData
+  · Tennis by the numbers
+LOCATION:Dubai
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-dubai
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Austin 2027
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270301
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-austin@tennisdata.io
+DESCRIPTION:WTA 250 · Hard\nDefending champion: Peyton Stearns\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-wta-austin\n\nTennisData
+  · Tennis by the numbers
+LOCATION:Austin
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-austin
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Merida 2027
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270301
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-merida@tennisdata.io
+DESCRIPTION:WTA 500 · Hard\nDefending champion: Cristina Bucsa\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-wta-merida\n\nTennisData
+  · Tennis by the numbers
+LOCATION:Mérida
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-merida
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Indian Wells 2027
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270315
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-indian-wells@tennisdata.io
+DESCRIPTION:WTA 1000 · Hard\nDefending champion: Aryna Sabalenka\n\nDraw 
+ and results: https://tennisdata.io/tournaments/2027-wta-indian-wells\n\nTe
+ nnisData · Tennis by the numbers
+LOCATION:Indian Wells
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-indian-wells
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Miami 2027
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270329
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-miami@tennisdata.io
+DESCRIPTION:WTA 1000 · Hard\nDefending champion: Aryna Sabalenka\n\nDraw 
+ and results: https://tennisdata.io/tournaments/2027-wta-miami\n\nTennisDat
+ a · Tennis by the numbers
+LOCATION:Miami
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-miami
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Bogota 2027
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270405
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-bogota@tennisdata.io
+DESCRIPTION:WTA 250 · Clay\nDefending champion: Marie Bouzkova\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-wta-bogota\n\nTennisData
+  · Tennis by the numbers
+LOCATION:Bogota
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-bogota
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Charleston 2027
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270405
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-charleston@tennisdata.io
+DESCRIPTION:WTA 500 · Clay\nDefending champion: Jessica Pegula\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-wta-charleston\n\nTennis
+ Data · Tennis by the numbers
+LOCATION:Charleston
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-charleston
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Linz 2027
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270412
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-linz@tennisdata.io
+DESCRIPTION:WTA 500 · Indoor\nDefending champion: Mirra Andreeva\n\nDraw 
+ and results: https://tennisdata.io/tournaments/2027-wta-linz\n\nTennisData
+  · Tennis by the numbers
+LOCATION:Linz
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-linz
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Rouen 2027
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270419
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-rouen@tennisdata.io
+DESCRIPTION:WTA 250 · Indoor\nDefending champion: Marta Kostyuk\n\nDraw a
+ nd results: https://tennisdata.io/tournaments/2027-wta-rouen\n\nTennisData
+  · Tennis by the numbers
+LOCATION:Rouen
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-rouen
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Stuttgart 2027
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270419
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-stuttgart@tennisdata.io
+DESCRIPTION:WTA 500 · Indoor\nDefending champion: Elena Rybakina\n\nDraw 
+ and results: https://tennisdata.io/tournaments/2027-wta-stuttgart\n\nTenni
+ sData · Tennis by the numbers
+LOCATION:Stuttgart
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-stuttgart
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Madrid 2027
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270503
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-madrid@tennisdata.io
+DESCRIPTION:WTA 1000 · Clay\nDefending champion: Marta Kostyuk\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-wta-madrid\n\nTennisData
+  · Tennis by the numbers
+LOCATION:Madrid
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Rabat 2027
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270503
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-rabat@tennisdata.io
+DESCRIPTION:WTA 250 · Clay\nDefending champion: Petra Marcinko\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-wta-rabat\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Rabat
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-rabat
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Rome 2027
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270517
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-rome@tennisdata.io
+DESCRIPTION:WTA 1000 · Clay\nDefending champion: Elina Svitolina\n\nDraw 
+ and results: https://tennisdata.io/tournaments/2027-wta-rome\n\nTennisData
+  · Tennis by the numbers
+LOCATION:Rome
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-rome
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Strasbourg 2027
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270523
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-strasbourg@tennisdata.io
+DESCRIPTION:WTA 500 · Clay\nDefending champion: Emma Navarro\n\nDraw and 
+ results: https://tennisdata.io/tournaments/2027-wta-strasbourg\n\nTennisDa
+ ta · Tennis by the numbers
+LOCATION:Strasbourg
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-strasbourg
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ 法国网球公开赛 2027
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270607
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-roland-garros@tennisdata.io
+DESCRIPTION:Grand Slam · Clay\nDefending champion: Alexander Zverev\n\nDr
+ aw and results: https://tennisdata.io/tournaments/2027-roland-garros\n\nTe
+ nnisData · Tennis by the numbers
+LOCATION:Paris
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-roland-garros
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ 法国网球公开赛 2027
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270607
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-french-open@tennisdata.io
+DESCRIPTION:Grand Slam · Clay\nDefending champion: Mirra Andreeva\n\nDraw
+  and results: https://tennisdata.io/tournaments/2027-wta-french-open\n\nTe
+ nnisData · Tennis by the numbers
+LOCATION:Paris
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-french-open
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ 'S-Hertogenbosch 2027
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270614
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-s-hertogenbosch@tennisdata.io
+DESCRIPTION:WTA 250 · Grass\nDefending champion: Liudmila Samsonova\n\nDr
+ aw and results: https://tennisdata.io/tournaments/2027-wta-s-hertogenbosch
+ \n\nTennisData · Tennis by the numbers
+LOCATION:'S-Hertogenbosch
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-s-hertogenbosch
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ London 2027
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270614
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-london@tennisdata.io
+DESCRIPTION:WTA 500 · Grass\nDefending champion: Donna Vekic\n\nDraw and 
+ results: https://tennisdata.io/tournaments/2027-wta-london\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:London
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-london
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Berlin 2027
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270621
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-berlin@tennisdata.io
+DESCRIPTION:WTA 500 · Grass\nDefending champion: Linda Noskova\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-wta-berlin\n\nTennisData
+  · Tennis by the numbers
+LOCATION:Berlin
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-berlin
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Nottingham 2027
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270621
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-nottingham@tennisdata.io
+DESCRIPTION:WTA 250 · Grass\nDefending champion: Marie Bouzkova\n\nDraw a
+ nd results: https://tennisdata.io/tournaments/2027-wta-nottingham\n\nTenni
+ sData · Tennis by the numbers
+LOCATION:Nottingham
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-nottingham
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Bad Homburg 2027
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270627
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-bad-homburg@tennisdata.io
+DESCRIPTION:WTA 500 · Grass\nDefending champion: Karolina Muchova\n\nDraw
+  and results: https://tennisdata.io/tournaments/2027-wta-bad-homburg\n\nTe
+ nnisData · Tennis by the numbers
+LOCATION:Bad Homburg
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-bad-homburg
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Eastbourne 2027
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270627
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-eastbourne@tennisdata.io
+DESCRIPTION:WTA 250 · Grass\nDefending champion: Madison Keys\n\nDraw and
+  results: https://tennisdata.io/tournaments/2027-wta-eastbourne\n\nTennisD
+ ata · Tennis by the numbers
+LOCATION:Eastbourne
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-eastbourne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ 温布尔登网球锦标赛 2027
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270712
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wimbledon@tennisdata.io
+DESCRIPTION:Grand Slam · Grass\nDefending champion: Jannik Sinner\n\nDraw
+  and results: https://tennisdata.io/tournaments/2027-wimbledon\n\nTennisDa
+ ta · Tennis by the numbers
+LOCATION:London
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wimbledon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ 温布尔登网球锦标赛 2027
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270712
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-wimbledon@tennisdata.io
+DESCRIPTION:Grand Slam · Grass\nDefending champion: Linda Noskova\n\nDraw
+  and results: https://tennisdata.io/tournaments/2027-wta-wimbledon\n\nTenn
+ isData · Tennis by the numbers
+LOCATION:London
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-wimbledon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Athens 2027
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270719
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-athens@tennisdata.io
+DESCRIPTION:WTA 250 · Hard\nDefending champion: Barbora Krejcikova\n\nDra
+ w and results: https://tennisdata.io/tournaments/2027-wta-athens\n\nTennis
+ Data · Tennis by the numbers
+LOCATION:Athens
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-athens
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Hamburg 2027
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270719
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-hamburg@tennisdata.io
+DESCRIPTION:WTA 250 · Clay\nDefending champion: Tamara Korpatsch\n\nDraw 
+ and results: https://tennisdata.io/tournaments/2027-wta-hamburg\n\nTennisD
+ ata · Tennis by the numbers
+LOCATION:Hamburg
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-hamburg
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Iasi 2027
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270726
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-iasi@tennisdata.io
+DESCRIPTION:WTA 250 · Clay\nDefending champion: Mayar Sherif\n\nDraw and 
+ results: https://tennisdata.io/tournaments/2027-wta-iasi\n\nTennisData · 
+ Tennis by the numbers
+LOCATION:Iasi
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-iasi
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Prague 2027
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270726
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-prague@tennisdata.io
+DESCRIPTION:WTA 250 · Hard\nDefending champion: Magda Linette\n\nDraw and
+  results: https://tennisdata.io/tournaments/2027-wta-prague\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Prague
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-prague
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Memphis 2027
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270802
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-memphis@tennisdata.io
+DESCRIPTION:WTA 250 · Hard\nDefending champion: Kristina Liutova\n\nDraw 
+ and results: https://tennisdata.io/tournaments/2027-wta-memphis\n\nTennisD
+ ata · Tennis by the numbers
+LOCATION:Memphis
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-memphis
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Washington Dc 2027
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270802
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-washington-dc@tennisdata.io
+DESCRIPTION:WTA 500 · Hard\n\nDraw and results: https://tennisdata.io/tou
+ rnaments/2027-wta-washington-dc\n\nTennisData · Tennis by the numbers
+LOCATION:Washington Dc
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-washington-dc
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Montreal 2027
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270813
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-montreal@tennisdata.io
+DESCRIPTION:WTA 1000 · Hard\nDefending champion: Victoria Mboko\n\nDraw a
+ nd results: https://tennisdata.io/tournaments/2027-wta-montreal\n\nTennisD
+ ata · Tennis by the numbers
+LOCATION:Montreal
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-montreal
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Cincinnati 2027
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270823
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-cincinnati@tennisdata.io
+DESCRIPTION:WTA 1000 · Hard\nDefending champion: Coco Gauff\n\nDraw and r
+ esults: https://tennisdata.io/tournaments/2027-wta-cincinnati\n\nTennisDat
+ a · Tennis by the numbers
+LOCATION:Cincinnati
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-cincinnati
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Monterrey 2027
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270829
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-monterrey@tennisdata.io
+DESCRIPTION:WTA 500 · Hard\nDefending champion: Diane Parry\n\nDraw and r
+ esults: https://tennisdata.io/tournaments/2027-wta-monterrey\n\nTennisData
+  · Tennis by the numbers
+LOCATION:Monterrey
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-monterrey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ 美国网球公开赛 2027
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270913
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-us-open@tennisdata.io
+DESCRIPTION:Grand Slam · Hard\nDefending champion: Alexander Zverev\n\nDr
+ aw and results: https://tennisdata.io/tournaments/2027-us-open\n\nTennisDa
+ ta · Tennis by the numbers
+LOCATION:New York
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-us-open
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ 美国网球公开赛 2027
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270913
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-us-open@tennisdata.io
+DESCRIPTION:Grand Slam · Hard\nDefending champion: Elena Rybakina\n\nDraw
+  and results: https://tennisdata.io/tournaments/2027-wta-us-open\n\nTennis
+ Data · Tennis by the numbers
+LOCATION:New York
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-us-open
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Guadalajara 2027
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270919
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-guadalajara@tennisdata.io
+DESCRIPTION:WTA 500 · Hard\nDefending champion: Iva Jovic\n\nDraw and res
+ ults: https://tennisdata.io/tournaments/2027-wta-guadalajara\n\nTennisData
+  · Tennis by the numbers
+LOCATION:Guadalajara
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-guadalajara
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Sao Paulo 2027
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270920
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-sao-paulo@tennisdata.io
+DESCRIPTION:WTA 250 · Hard\nDefending champion: Kaitlin Quevedo\n\nDraw a
+ nd results: https://tennisdata.io/tournaments/2027-wta-sao-paulo\n\nTennis
+ Data · Tennis by the numbers
+LOCATION:Sao Paulo
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-sao-paulo
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Seoul 2027
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270927
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-seoul@tennisdata.io
+DESCRIPTION:WTA 250 · Hard\nDefending champion: Kimberly Birrell\n\nDraw 
+ and results: https://tennisdata.io/tournaments/2027-wta-seoul\n\nTennisDat
+ a · Tennis by the numbers
+LOCATION:Seoul
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-seoul
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Singapore 2027
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270927
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-singapore@tennisdata.io
+DESCRIPTION:WTA 500 · Indoor\nDefending champion: Leylah Fernandez\n\nDra
+ w and results: https://tennisdata.io/tournaments/2027-wta-singapore\n\nTen
+ nisData · Tennis by the numbers
+LOCATION:Singapore
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-singapore
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Beijing 2027
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271011
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-beijing@tennisdata.io
+DESCRIPTION:WTA 1000 · Hard\nDefending champion: Qinwen Zheng\n\nDraw and
+  results: https://tennisdata.io/tournaments/2027-wta-beijing\n\nTennisData
+  · Tennis by the numbers
+LOCATION:Beijing
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-beijing
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Wuhan 2027
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271018
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-wuhan@tennisdata.io
+DESCRIPTION:WTA 1000 · Hard\nDefending champion: Maja Chwalinska\n\nDraw 
+ and results: https://tennisdata.io/tournaments/2027-wta-wuhan\n\nTennisDat
+ a · Tennis by the numbers
+LOCATION:Wuhan
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-wuhan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Ningbo 2027
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271025
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-ningbo@tennisdata.io
+DESCRIPTION:WTA 500 · Hard\nDefending champion: Elena Rybakina\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-wta-ningbo\n\nTennisData
+  · Tennis by the numbers
+LOCATION:Ningbo
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-ningbo
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Osaka 2027
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271025
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-osaka@tennisdata.io
+DESCRIPTION:WTA 250 · Hard\nDefending champion: Katerina Siniakova\n\nDra
+ w and results: https://tennisdata.io/tournaments/2027-wta-osaka\n\nTennisD
+ ata · Tennis by the numbers
+LOCATION:Osaka
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-osaka
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Guangzhou 2027
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271101
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-guangzhou@tennisdata.io
+DESCRIPTION:WTA 250 · Hard\nDefending champion: Harriet Dart\n\nDraw and 
+ results: https://tennisdata.io/tournaments/2027-wta-guangzhou\n\nTennisDat
+ a · Tennis by the numbers
+LOCATION:Guangzhou
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-guangzhou
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Tokyo 2027
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271101
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-tokyo@tennisdata.io
+DESCRIPTION:WTA 500 · Hard\nDefending champion: Diana Shnaider\n\nDraw an
+ d results: https://tennisdata.io/tournaments/2027-wta-tokyo\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Tokyo
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-tokyo
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Hong Kong 2027
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271108
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-hong-kong@tennisdata.io
+DESCRIPTION:WTA 250 · Hard\nDefending champion: Claire Liu\n\nDraw and re
+ sults: https://tennisdata.io/tournaments/2027-wta-hong-kong\n\nTennisData 
+ · Tennis by the numbers
+LOCATION:Hong Kong
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-hong-kong
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ Manila 2027
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271108
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-manila@tennisdata.io
+DESCRIPTION:WTA 250 · Hard\n\nDraw and results: https://tennisdata.io/tou
+ rnaments/2027-wta-manila\n\nTennisData · Tennis by the numbers
+LOCATION:Manila
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-manila
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:◎ WTA Finals 2027
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271115
+DTSTAMP:20261219T031445Z
+UID:tournament-2027-wta-finals@tennisdata.io
+DESCRIPTION:WTA Finals · Indoor\nDefending champion: Mirra Andreeva\n\nDr
+ aw and results: https://tennisdata.io/tournaments/2027-wta-finals\n\nTenni
+ sData · Tennis by the numbers
+LOCATION:Charlotte
+TRANSP:TRANSPARENT
+URL:https://tennisdata.io/tournaments/2027-wta-finals
+END:VEVENT
+END:VCALENDAR
