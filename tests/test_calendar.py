@@ -10,7 +10,9 @@ class Tests(unittest.TestCase):
         uid,stamp,title=update.parse_match(self.row(),'atp')
         self.assertEqual(uid,'atp-123@personal-tennis-calendar')
         self.assertEqual(stamp.hour,8)
-        self.assertIn('决赛',title)
+        self.assertIn('决赛 / Final',title)
+        self.assertIn('澳大利亚网球公开赛 / Australian Open',title)
+        self.assertIn('男单 / Men’s singles',title)
     def test_tba(self):
         self.assertIsNone(update.parse_match({**self.row(),'startTimeStatus':'not_scheduled'},'atp'))
     def test_reschedule(self):
@@ -66,6 +68,20 @@ class Tests(unittest.TestCase):
         cal.add_component(self.slam('roland-garros'))
         cal.add_component(self.slam('wta-french-open'))
         self.assertEqual(update.deduplicate_slams(cal),1)
+    def test_bilingual_tournament(self):
+        event=self.slam('australian-open')
+        del event['DESCRIPTION']
+        event.add('description','Grand Slam · Hard\nDefending champion: A\nDraw and results: https://example.com\nTennisData · Tennis by the numbers')
+        uid=str(event['UID'])
+        update.localize_tournament(event)
+        self.assertEqual(str(event['SUMMARY']),'澳大利亚网球公开赛 / Australian Open 2027')
+        self.assertEqual(str(event['UID']),uid)
+        self.assertEqual(event.decoded('DTSTART'),dt.date(2027,1,17))
+        self.assertEqual(event.decoded('DTEND'),dt.date(2027,2,1))
+        notes=str(event['DESCRIPTION'])
+        for value in ('2027-01-17 – 2027-01-31','墨尔本 / Melbourne','四大满贯 / Grand Slam','硬地 / Hard','卫冕冠军 / Defending champion: A','签表及赛果 / Draw and results: https://example.com','数据来源 / Source: TennisData'):
+            self.assertIn(value,notes)
+        self.assertEqual(update.translate('◎ New Sponsor Open 2027','Dubai'),'◎ 迪拜网球赛事 / New Sponsor Open 2027')
     def test_legacy_slam_uid(self):
         cal=update.base('Test')
         cal.add_component(self.slam('australian-open'))
