@@ -1,0 +1,45 @@
+{
+  "players": [],
+  "levels": [
+    "slam",
+    "1000"
+  ],
+  "rounds": [
+    "semifinal",
+    "final"
+  ],
+  "reminders_minutes": [
+    1440,
+    30
+  ],
+  "atp": {
+    "players": [],
+    "levels": [
+      "slam",
+      "1000"
+    ],
+    "rounds": [
+      "semifinal",
+      "final"
+    ],
+    "reminders_minutes": [
+      1440,
+      30
+    ]
+  },
+  "wta": {
+    "players": [],
+    "levels": [
+      "slam",
+      "1000"
+    ],
+    "rounds": [
+      "semifinal",
+      "final"
+    ],
+    "reminders_minutes": [
+      1440,
+      30
+    ]
+  }
+}
