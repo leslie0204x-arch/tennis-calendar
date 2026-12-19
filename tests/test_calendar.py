@@ -13,6 +13,33 @@ class Tests(unittest.TestCase):
         self.assertIn('决赛 / Final',title)
         self.assertIn('澳大利亚网球公开赛 / Australian Open',title)
         self.assertIn('男单 / Men’s singles',title)
+    def test_match_filters(self):
+        row={**self.row(),'player1':{'name':'Jannik Sinner'},'player2':{'name':'Carlos Alcaraz'},'roundId':10,'round':{'name':'1/2'},'tournament':{'name':'Australian Open','rankId':4}}
+        uid,stamp,title=update.parse_match(row,'atp')
+        self.assertEqual(update.round_code(row),'semifinal')
+        self.assertEqual(update.match_level(row,'atp',stamp,{}),'slam')
+        meta={'X-TENNIS-LEVEL':'slam','X-TENNIS-ROUND':'semifinal','X-TENNIS-PLAYERS':'["Jannik Sinner","Carlos Alcaraz"]'}
+        event=update.match_event(uid,stamp,title,metadata=meta)
+        prefs={'players':['辛纳'],'levels':['slam'],'rounds':['semifinal','final'],'reminders_minutes':[1440,30]}
+        self.assertTrue(update.matches_filter(event,prefs))
+        self.assertFalse(update.matches_filter(event,{**prefs,'players':['Gauff']}))
+        self.assertFalse(update.matches_filter(event,{**prefs,'levels':['500']}))
+        self.assertFalse(update.matches_filter(event,{**prefs,'rounds':['final']}))
+        reminded=update.alarm_event(event,prefs['reminders_minutes'])
+        self.assertEqual(str(reminded['UID']),uid)
+        self.assertEqual(len(reminded.walk('VALARM')),2)
+        self.assertEqual({a.decoded('TRIGGER') for a in reminded.walk('VALARM')},{dt.timedelta(days=-1),dt.timedelta(minutes=-30)})
+        self.assertEqual(len(event.walk('VALARM')),0)
+        cal=update.base('Test')
+        cal.add_component(reminded)
+        self.assertEqual(len(update.Calendar.from_ical(cal.to_ical()).walk('VALARM')),2)
+    def test_level_not_guessed(self):
+        row={**self.row(),'tournament':{'name':'Test Open','rankId':2}}
+        stamp=dt.datetime(2027,1,17,tzinfo=dt.timezone.utc)
+        self.assertEqual(update.match_level(row,'atp',stamp,{}),'main')
+        index={('atp','test open'):[(dt.date(2027,1,10),dt.date(2027,1,20),'500')]}
+        self.assertEqual(update.match_level(row,'atp',stamp,index),'500')
+        self.assertEqual(update.match_level(row,'wta',stamp,index),'main')
     def test_tba(self):
         self.assertIsNone(update.parse_match({**self.row(),'startTimeStatus':'not_scheduled'},'atp'))
     def test_reschedule(self):
