@@ -1,4 +1,4 @@
-# 网球赛事日历 V0.3
+# 网球赛事日历 V0.4
 个人网球观赛计划，支持 Apple 日历订阅。年度赛事来自 TennisData；单场赛程来自 Tennis API。公开发布任何第三方数据前请确认相应许可；如不允许，直接订阅原始日历。
 
 ## 使用
@@ -26,3 +26,10 @@
 - 订阅网页可编辑、复制个人配置，提交至 GitHub 配置文件并运行工作流后生效；单纯在网页选项中修改并未保存。避免同时订阅重叠日历。
 - 通过 ICS VALARM 发送相对开赛时间的提醒，客户端必须允许订阅日历通知。赛程临时公布或更新可能导致提前一天的提醒无法送达，不能保证实时。首次发布空日历也是正常状态。
 - 配置与筛选结果采用已有 `PUBLISH_MATCHES` 开关，仅在发布启用时生成；须有供应商公开发布许可。
+
+## 男子与女子分别订阅 / Separate ATP and WTA
+- 男子：`matches-atp.ics`（全部），`matches-atp-personal.ics`（个人关注），`matches-atp-finals.ics`（半决赛和决赛）。
+- 女子：`matches-wta.ics`、`matches-wta-personal.ics`、`matches-wta-finals.ics`。
+- 分级订阅：`matches-atp-level-{slam|1000|500|250|finals|main}.ics`，女子同理替换 atp 为 wta。以原始数据集 UID 前缀筛选，不从赛事或球员名字推测性别。
+- 原综合订阅地址仍兼容。在 `match-preferences.json` 中可选添加独立 `atp`、`wta` 对象，结构与原四个偏好字段一致；缺省时继承原综合设置。网页提供男女配置切换，复制时保存两组设置，需提交 GitHub 并运行更新才生效。
+- 分组、分级和提醒均使用现有赛程数据，不增加 API 调用量。避免同时订阅同组重叠日历。
