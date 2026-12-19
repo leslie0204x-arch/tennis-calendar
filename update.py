@@ -1,4 +1,4 @@
-import os, json, datetime as dt, urllib.request, urllib.parse
+import os, re, hashlib, json, datetime as dt, urllib.request, urllib.parse
 from copy import deepcopy
 from pathlib import Path
 from icalendar import Calendar, Event
@@ -15,6 +15,68 @@ def write(name, cal):
     path=OUT/(name+'.ics'); tmp=path.with_suffix('.tmp'); tmp.write_bytes(cal.to_ical()); tmp.replace(path)
 def base(name):
     c=Calendar(); c.add('prodid','-//Personal Tennis Calendar//ZH'); c.add('version','2.0'); c.add('x-wr-calname',name); return c
+SLAM_ALIASES={
+    'australian-open':'australian-open',
+    'roland-garros':'roland-garros','french-open':'roland-garros',
+    'wimbledon':'wimbledon','us-open':'us-open',
+}
+def slam_key(event):
+    # Match known upstream tournament IDs only, never a generic title or a match event.
+    uid=str(event.get('UID',''))
+    match=re.fullmatch(r'tournament-(\d{4})-(?:wta-)?([a-z-]+)@tennisdata\.io',uid)
+    if not match or match.group(2) not in SLAM_ALIASES:
+        return None
+    start=event.decoded('DTSTART')
+    end=event.decoded('DTEND') if event.get('DTEND') else None
+    if type(start) is not dt.date or type(end) is not dt.date or start>=end:
+        return None
+    return (match.group(1),SLAM_ALIASES[match.group(2)],start,end,str(event.get('LOCATION','')).strip().casefold())
+
+def deduplicate_slams(calendar):
+    groups={}
+    for event in calendar.walk('VEVENT'):
+        key=slam_key(event)
+        if key:
+            groups.setdefault(key,[]).append(event)
+    removed=set()
+    for events in groups.values():
+        if len(events)<2:
+            continue
+        # Prefer the original ATP UID, so an existing subscription updates in place.
+        ordered=sorted(events,key=lambda event:('-wta-' in str(event['UID']),str(event['UID'])))
+        keep=ordered[0]
+        men=next((e for e in ordered if '-wta-' not in str(e['UID'])),None)
+        women=next((e for e in ordered if '-wta-' in str(e['UID'])),None)
+        if men is not None and women is not None:
+            notes=[]
+            for label,event in [('男子赛事',men),('女子赛事',women)]:
+                description=str(event.get('DESCRIPTION','')).strip()
+                url=str(event.get('URL','')).strip()
+                notes.append(label+'：\n'+description+('\n'+url if url and url not in description else ''))
+            if keep.get('DESCRIPTION') is not None:
+                del keep['DESCRIPTION']
+            keep.add('description','四大满贯｜男女赛事合并展示\n\n'+'\n\n'.join(notes))
+        removed.update(id(e) for e in ordered[1:])
+    calendar.subcomponents=[e for e in calendar.subcomponents if id(e) not in removed]
+    return len(removed)
+
+def legacy_slam_calendar(calendar):
+    # V0.1 used /slam.ics and hashed tournament IDs; keep those subscribers current.
+    clone=deepcopy(calendar)
+    names={'australian-open':'Australian Open','roland-garros':'Roland-Garros','wimbledon':'Wimbledon','us-open':'US Open'}
+    groups={}
+    for event in clone.walk('VEVENT'):
+        key=slam_key(event)
+        if key:
+            groups.setdefault(key[:2],[]).append(event)
+    for (year,slug),events in groups.items():
+        # Conflicting dates are not merged or assigned the same ID.
+        if len(events)==1:
+            uid=hashlib.sha256(f'{year}|slam|{names[slug]}'.encode()).hexdigest()[:32]+'@tennis-calendar'
+            del events[0]['UID']
+            events[0].add('uid',uid)
+    return clone
+
 def update_tournaments():
     pending={}
     for key,slug in SOURCES.items():
@@ -24,7 +86,10 @@ def update_tournaments():
         c['X-WR-CALNAME']=NAMES[key]
         for e in events:
             if e.get('SUMMARY'): e['SUMMARY']=translate(str(e['SUMMARY']))
+        removed=deduplicate_slams(c)
+        print(f'{key}: removed {removed} duplicate Grand Slam events')
         pending[key]=c
+    pending['slam']=legacy_slam_calendar(pending['grand-slams'])
     for key,c in pending.items():
         write(key,c)
 def label(obj):
