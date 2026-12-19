@@ -24,28 +24,78 @@ def update_tournaments():
             if e.get('SUMMARY'): e['SUMMARY']=translate(str(e['SUMMARY']))
         write(key,c)
 def label(obj):
-    return str(obj.get('name','')) if isinstance(obj,dict) else str(obj or '')
+    return str(obj.get('name') or '') if isinstance(obj,dict) else str(obj or '')
+
+ROUND_NAMES={'Final':'决赛','1/2':'半决赛','Semifinal':'半决赛','1/4':'四分之一决赛','Quarterfinal':'四分之一决赛','1/8':'十六强'}
+HOST='tennis-api-atp-wta-itf.p.rapidapi.com'
+MAX_PAGES_PER_TOUR=2
+PAGE_SIZE=500
+
+def parse_match(row,tour):
+    start=row.get('startTime') or row.get('date')
+    if row.get('startTimeStatus')=='not_scheduled' or not start:
+        return None
+    mid=row.get('matchId') or row.get('id')
+    tournament=label(row.get('tournament'))
+    p1,p2=label(row.get('player1')),label(row.get('player2'))
+    if not all((mid,tournament,p1,p2)):
+        raise ValueError('Scheduled match is missing required fields')
+    stamp=dt.datetime.fromisoformat(start.replace('Z','+00:00'))
+    if stamp.tzinfo is None:
+        raise ValueError('Missing match time zone')
+    round_name=label(row.get('round'))
+    round_name=ROUND_NAMES.get(round_name,round_name)
+    uid=f'{tour}-{mid}@personal-tennis-calendar'
+    return uid,stamp.astimezone(dt.timezone.utc),f"🎾 {translate(tournament)}｜{'男单' if tour=='atp' else '女单'} {round_name}｜{p1} vs {p2}"
+
+def fixtures(key,tour):
+    for page in range(1,MAX_PAGES_PER_TOUR+1):
+        query=urllib.parse.urlencode({'include':'round,tournament,tournament.rank','filter':'PlayerGroup:singles;TourRank:2,3,4,7','pageSize':PAGE_SIZE,'pageNo':page})
+        payload=json.loads(fetch(f'https://{HOST}/tennis/v2/{tour}/fixtures?{query}',{'X-RapidAPI-Host':HOST,'X-RapidAPI-Key':key}))
+        if not isinstance(payload.get('data'),list) or not isinstance(payload.get('hasNextPage'),bool):
+            raise ValueError('Unexpected fixtures response envelope')
+        yield from payload['data']
+        if not payload['hasNextPage'] or not payload['data']:
+            return
+    raise ValueError('Fixtures pagination exceeded safe per-run request limit; existing calendar retained')
+
 def update_matches():
     key=os.environ.get('RAPIDAPI_KEY')
-    if not key: print('No RAPIDAPI_KEY: matches skipped'); return
-    host='tennis-api-atp-wta-itf.p.rapidapi.com'; cal=base('网球单场比赛'); seen=set()
+    if not key:
+        print('No RAPIDAPI_KEY: matches skipped')
+        return
+    publish=os.environ.get('PUBLISH_MATCHES','').lower()=='true'
+    cal=base('网球单场比赛')
+    seen=set()
     for tour in ('atp','wta'):
-        page=1
-        while True:
-            query=urllib.parse.urlencode({'include':'round,tournament,tournament.rank','filter':'PlayerGroup:singles;TourRank:2,3,4','pageSize':100,'pageNo':page})
-            data=json.loads(fetch(f'https://{host}/tennis/v2/{tour}/fixtures?{query}',{'X-RapidAPI-Host':host,'X-RapidAPI-Key':key}))
-            for row in data['data']:
-                start=row.get('startTime') or row.get('date'); mid=row.get('matchId') or row.get('id')
-                if not start or not mid: continue
-                uid=f'{tour}-{mid}@personal-tennis-calendar';
-                if uid in seen: continue
-                seen.add(uid); stamp=dt.datetime.fromisoformat(start.replace('Z','+00:00'))
-                if stamp.tzinfo is None: raise ValueError('Missing time zone')
-                e=Event(); e.add('uid',uid); e.add('dtstamp',dt.datetime.now(dt.timezone.utc)); e.add('dtstart',stamp.astimezone(dt.timezone.utc)); e.add('summary',f"🎾 {translate(label(row.get('tournament')))} {label(row.get('round'))} | {label(row.get('player1')) or '待定'} vs {label(row.get('player2')) or '待定'}"); e.add('description','计划开赛时间；可能因前序比赛或天气变化。结束时间未确定。'); cal.add_component(e)
-            if not data.get('hasNextPage'): break
-            page+=1
-            if page>100: raise ValueError('Pagination limit exceeded')
-    write('matches',cal)
+        total,scheduled,unscheduled=0,0,0
+        for row in fixtures(key,tour):
+            total+=1
+            match=parse_match(row,tour)
+            if match is None:
+                unscheduled+=1
+                continue
+            uid,stamp,title=match
+            if uid in seen:
+                continue
+            seen.add(uid)
+            scheduled+=1
+            e=Event()
+            e.add('uid',uid)
+            e.add('dtstamp',dt.datetime.now(dt.timezone.utc))
+            e.add('dtstart',stamp)
+            e.add('summary',title)
+            e.add('description','计划开赛时间；可能因前序比赛或天气变化。结束时间未确定。数据源：Tennis API')
+            cal.add_component(e)
+        print(f'{tour.upper()} API OK: rows={total}, scheduled={scheduled}, time_tba={unscheduled}')
+    # This serializes the calendar even in validation mode, without publishing or logging match data.
+    Calendar.from_ical(cal.to_ical())
+    if publish:
+        write('matches',cal)
+        print(f'Match calendar written: {len(seen)} timed events')
+    else:
+        print(f'Validation only: {len(seen)} timed events; match data not published')
+
 if __name__=='__main__':
     import sys
     if '--matches-only' in sys.argv: update_matches()
