@@ -5,12 +5,67 @@ from icalendar import Calendar, Event
 OUT=Path('public'); OUT.mkdir(exist_ok=True)
 SOURCES={'tour':'tour','atp':'atp','wta':'wta','grand-slams':'grand-slams'}
 NAMES={'tour':'网球巡回赛','atp':'ATP 男子巡回赛','wta':'WTA 女子巡回赛','grand-slams':'四大满贯'}
-TRANSLATIONS={'Australian Open':'澳大利亚网球公开赛','Roland Garros':'法国网球公开赛','French Open':'法国网球公开赛','Wimbledon':'温布尔登网球锦标赛','US Open':'美国网球公开赛'}
+TRANSLATIONS={"australian open":"澳大利亚网球公开赛","roland garros":"法国网球公开赛","roland-garros":"法国网球公开赛","french open":"法国网球公开赛","wimbledon":"温布尔登网球锦标赛","us open":"美国网球公开赛","u.s. open":"美国网球公开赛","wta finals":"WTA 年终总决赛","nitto atp finals":"ATP 年终总决赛","atp finals":"ATP 年终总决赛","next gen atp finals":"ATP 新生代总决赛","bnp paribas fortis european open":"欧洲网球公开赛","grand prix auvergne-rhone-alpes":"奥弗涅-罗讷-阿尔卑斯大奖赛","erste bank open":"维也纳公开赛","swiss indoors basel":"巴塞尔室内网球赛","rolex paris masters":"巴黎大师赛","indian wells":"印第安维尔斯公开赛","indian wells open":"印第安维尔斯公开赛","miami":"迈阿密公开赛","miami open":"迈阿密公开赛","monte-carlo masters":"蒙特卡洛大师赛","madrid":"马德里公开赛","madrid open":"马德里公开赛","rome":"罗马公开赛","italian open":"意大利网球公开赛","national bank open":"加拿大网球公开赛","cincinnati":"辛辛那提公开赛","cincinnati open":"辛辛那提公开赛","rolex shanghai masters":"上海大师赛","china open":"中国网球公开赛","kinoshita group japan open tennis championships":"日本网球公开赛","queen's club championships":"女王俱乐部网球锦标赛","halle open":"哈雷公开赛","hong kong tennis open":"香港网球公开赛","argentina open":"阿根廷网球公开赛","chile open":"智利网球公开赛","mexican open":"墨西哥网球公开赛","qatar open":"卡塔尔网球公开赛","u.s. men's clay court championship":"美国男子红土网球锦标赛","bmw open":"慕尼黑宝马公开赛","grand prix hassan ii":"哈桑二世网球大奖赛","nordea open":"瑞典网球公开赛","mubadala dc open":"华盛顿网球公开赛","asb classic":"奥克兰经典赛","open occitanie":"奥克西塔尼公开赛","tiriac open":"布加勒斯特网球公开赛","libéma open":"利贝马公开赛","generali open":"基茨比厄尔公开赛","almaty open":"阿拉木图公开赛","bybit stockholm open":"斯德哥尔摩公开赛","brisbane international":"布里斯班国际赛","adelaide international":"阿德莱德国际赛","dallas open":"达拉斯公开赛","rotterdam open":"鹿特丹公开赛","delray beach open":"德尔雷海滩公开赛","rio open":"里约公开赛","dubai tennis championships":"迪拜网球锦标赛","barcelona open":"巴塞罗那公开赛","geneva open":"日内瓦公开赛","hamburg open":"汉堡公开赛","stuttgart open":"斯图加特公开赛","vanda pharmaceuticals mallorca championships":"马略卡网球锦标赛","lexus eastbourne open":"伊斯特本公开赛","efg swiss open gstaad":"格施塔德瑞士公开赛","plava laguna croatia open umag":"乌马格克罗地亚公开赛","millennium estoril open":"埃斯托里尔公开赛","mifel tennis open by telcel oppo":"洛斯卡沃斯网球公开赛","winston-salem open":"温斯顿-塞勒姆公开赛","aito hangzhou open":"杭州公开赛","chengdu open":"成都公开赛"}
+CITIES={"almaty":"阿拉木图","brussels":"布鲁塞尔","ningbo":"宁波","osaka":"大阪","lyon":"里昂","vienna":"维也纳","guangzhou":"广州","basel":"巴塞尔","tokyo":"东京","chennai":"金奈","hong kong":"香港","paris":"巴黎","stockholm":"斯德哥尔摩","indian wells":"印第安维尔斯","turin":"都灵","reggio calabria":"雷焦卡拉布里亚","brisbane":"布里斯班","auckland":"奥克兰","adelaide":"阿德莱德","hobart":"霍巴特","melbourne":"墨尔本","abu dhabi":"阿布扎比","cluj-napoca":"克卢日-纳波卡","ostrava":"俄斯特拉发","montpellier":"蒙彼利埃","doha":"多哈","buenos aires":"布宜诺斯艾利斯","dallas":"达拉斯","rotterdam":"鹿特丹","dubai":"迪拜","delray beach":"德尔雷海滩","rio de janeiro":"里约热内卢","austin":"奥斯汀","santiago":"圣地亚哥","mérida":"梅里达","merida":"梅里达","acapulco":"阿卡普尔科","miami":"迈阿密","bogota":"波哥大","charleston":"查尔斯顿","marrakech":"马拉喀什","bucharest":"布加勒斯特","houston":"休斯敦","monte-carlo":"蒙特卡洛","linz":"林茨","munich":"慕尼黑","barcelona":"巴塞罗那","rouen":"鲁昂","stuttgart":"斯图加特","madrid":"马德里","rabat":"拉巴特","rome":"罗马","geneva":"日内瓦","hamburg":"汉堡","strasbourg":"斯特拉斯堡","'s-hertogenbosch":"斯海尔托亨博斯","london":"伦敦","berlin":"柏林","halle":"哈雷","nottingham":"诺丁汉","bad homburg":"巴特洪堡","mallorca":"马略卡","eastbourne":"伊斯特本","athens":"雅典","gstaad":"格施塔德","bastad":"巴斯塔德","umag":"乌马格","kitzbuhel":"基茨比厄尔","iasi":"雅西","estoril":"埃斯托里尔","prague":"布拉格","memphis":"孟菲斯","los cabos":"洛斯卡沃斯","washington":"华盛顿","washington dc":"华盛顿","montreal":"蒙特利尔","toronto":"多伦多","cincinnati":"辛辛那提","monterrey":"蒙特雷","winston-salem":"温斯顿-塞勒姆","new york":"纽约","guadalajara":"瓜达拉哈拉","sao paulo":"圣保罗","seoul":"首尔","singapore":"新加坡","hangzhou":"杭州","chengdu":"成都","beijing":"北京","shanghai":"上海","wuhan":"武汉","manila":"马尼拉","charlotte":"夏洛特"}
+SURFACES={'Hard':'硬地','Clay':'红土','Grass':'草地','Indoor':'室内','Carpet':'地毯'}
 def fetch(url,headers=None):
     with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'PersonalTennisCalendar/1.0',**(headers or {})}),timeout=45) as r: return r.read()
-def translate(text):
-    for en,zh in TRANSLATIONS.items(): text=text.replace(en,zh)
-    return text
+def translate(text, location=''):
+    # Keep the exact original English title (including sponsors and year).
+    original=text.strip()
+    name=re.sub(r'^◎\s*','',original)
+    name=re.sub(r'\s+\d{4}$','',name).strip()
+    if ' / ' in original:
+        return original
+    zh=TRANSLATIONS.get(name.casefold())
+    if not zh:
+        city=CITIES.get(location.strip().casefold()) or CITIES.get(name.casefold())
+        # A descriptive Chinese name, not an invented official Chinese sponsor name.
+        zh=city+'网球赛事' if city else '网球赛事'
+    prefix='◎ ' if original.startswith('◎') else ''
+    return f"{prefix}{zh} / {original.removeprefix('◎').strip()}"
+
+def bilingual_note(text):
+    results=[]
+    for line in text.splitlines():
+        m=re.fullmatch(r'(ATP(?: \d+| Finals)?|WTA(?: \d+| Finals)?|Grand Slam)\s*·\s*(.+)',line)
+        if m:
+            level,surface=m.groups()
+            level_zh={'Grand Slam':'四大满贯','ATP Finals':'ATP 年终总决赛','WTA Finals':'WTA 年终总决赛'}.get(level,level)
+            results.append('级别 / Level: '+(level if level_zh==level else level_zh+' / '+level))
+            results.append('场地 / Surface: '+(SURFACES[surface]+' / '+surface if surface in SURFACES else surface))
+        elif line.startswith('Defending champion:'):
+            results.append('卫冕冠军 / '+line)
+        elif line.startswith('Draw and results:'):
+            results.append('签表及赛果 / '+line)
+        elif line=='TennisData · Tennis by the numbers':
+            results.append('数据来源 / Source: '+line)
+        else:
+            results.append(line)
+    return '\n'.join(results)
+
+def localize_tournament(event):
+    location=str(event.get('LOCATION',''))
+    if event.get('SUMMARY'):
+        title=translate(str(event['SUMMARY']),location)
+        del event['SUMMARY']
+        event.add('summary',title)
+    notes=[]
+    start=event.decoded('DTSTART')
+    end=event.decoded('DTEND') if event.get('DTEND') else None
+    if type(start) is dt.date:
+        last=end-dt.timedelta(days=1) if type(end) is dt.date and end>start else start
+        notes.append('赛事日期 / Dates: '+start.isoformat()+((' – '+last.isoformat()) if last!=start else ''))
+        notes.append('全天赛事日程，非单场开赛时间 / All-day tournament schedule, not individual match times')
+    if location:
+        city=CITIES.get(location.strip().casefold())
+        notes.append('地点 / Location: '+(city+' / ' if city else '')+location)
+    description=bilingual_note(str(event.get('DESCRIPTION','')))
+    if description:
+        notes.append(description)
+    if event.get('DESCRIPTION') is not None:
+        del event['DESCRIPTION']
+    event.add('description','\n\n'.join(notes))
 def write(name, cal):
     path=OUT/(name+'.ics'); tmp=path.with_suffix('.tmp'); tmp.write_bytes(cal.to_ical()); tmp.replace(path)
 def base(name):
@@ -49,13 +104,13 @@ def deduplicate_slams(calendar):
         women=next((e for e in ordered if '-wta-' in str(e['UID'])),None)
         if men is not None and women is not None:
             notes=[]
-            for label,event in [('男子赛事',men),('女子赛事',women)]:
+            for label,event in [('男子赛事 / Men',men),('女子赛事 / Women',women)]:
                 description=str(event.get('DESCRIPTION','')).strip()
                 url=str(event.get('URL','')).strip()
                 notes.append(label+'：\n'+description+('\n'+url if url and url not in description else ''))
             if keep.get('DESCRIPTION') is not None:
                 del keep['DESCRIPTION']
-            keep.add('description','四大满贯｜男女赛事合并展示\n\n'+'\n\n'.join(notes))
+            keep.add('description','四大满贯｜男女赛事合并展示 / Grand Slam | Men’s and women’s events combined\n\n'+'\n\n'.join(notes))
         removed.update(id(e) for e in ordered[1:])
     calendar.subcomponents=[e for e in calendar.subcomponents if id(e) not in removed]
     return len(removed)
@@ -84,9 +139,9 @@ def update_tournaments():
         events=c.walk('VEVENT')
         if not events or any(not e.get('UID') or not e.get('DTSTART') for e in events): raise ValueError('Invalid or empty feed: '+key)
         c['X-WR-CALNAME']=NAMES[key]
-        for e in events:
-            if e.get('SUMMARY'): e['SUMMARY']=translate(str(e['SUMMARY']))
         removed=deduplicate_slams(c)
+        for e in c.walk('VEVENT'):
+            localize_tournament(e)
         print(f'{key}: removed {removed} duplicate Grand Slam events')
         pending[key]=c
     pending['slam']=legacy_slam_calendar(pending['grand-slams'])
@@ -95,7 +150,7 @@ def update_tournaments():
 def label(obj):
     return str(obj.get('name') or '') if isinstance(obj,dict) else str(obj or '')
 
-ROUND_NAMES={'Final':'决赛','1/2':'半决赛','Semifinal':'半决赛','1/4':'四分之一决赛','Quarterfinal':'四分之一决赛','1/8':'十六强'}
+ROUND_NAMES={'Final':'决赛 / Final','1/2':'半决赛 / Semifinal','Semifinal':'半决赛 / Semifinal','1/4':'四分之一决赛 / Quarterfinal','Quarterfinal':'四分之一决赛 / Quarterfinal','1/8':'十六强 / Round of 16','Round of 16':'十六强 / Round of 16','Round of 32':'三十二强 / Round of 32','Round of 64':'六十四强 / Round of 64','Round of 128':'一百二十八强 / Round of 128','Round Robin':'小组循环赛 / Round Robin','Qualifying':'资格赛 / Qualifying'}
 HOST='tennis-api-atp-wta-itf.p.rapidapi.com'
 MAX_PAGES_PER_TOUR=2
 PAGE_SIZE=500
@@ -113,9 +168,9 @@ def parse_match(row,tour):
     if stamp.tzinfo is None:
         raise ValueError('Missing match time zone')
     round_name=label(row.get('round'))
-    round_name=ROUND_NAMES.get(round_name,round_name)
+    round_name=ROUND_NAMES.get(round_name,('轮次 / Round: '+round_name) if round_name else '轮次待定 / Round TBD')
     uid=f'{tour}-{mid}@personal-tennis-calendar'
-    return uid,stamp.astimezone(dt.timezone.utc),f"🎾 {translate(tournament)}｜{'男单' if tour=='atp' else '女单'} {round_name}｜{p1} vs {p2}"
+    return uid,stamp.astimezone(dt.timezone.utc),f"🎾 {translate(tournament)}｜{'男单 / Men’s singles' if tour=='atp' else '女单 / Women’s singles'} {round_name}｜{p1} vs {p2}"
 
 def fixtures(key,tour):
     for page in range(1,MAX_PAGES_PER_TOUR+1):
@@ -130,7 +185,7 @@ def fixtures(key,tour):
 
 def match_event(uid,stamp,title,old=None,now=None):
     now=now or dt.datetime.now(dt.timezone.utc)
-    description='计划开赛时间；可能因前序比赛或天气变化。结束时间未确定。数据源：Tennis API'
+    description='计划开赛时间；可能因前序比赛或天气变化。结束时间未确定。\nScheduled start; subject to change due to earlier matches or weather. End time is not confirmed.\n数据来源 / Source: Tennis API'
     if old is not None and old.decoded('DTSTART')==stamp and str(old.get('SUMMARY'))==title and str(old.get('DESCRIPTION'))==description:
         return deepcopy(old)
     event=Event()
