@@ -12,65 +12,93 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-APPLE-CALENDAR-COLOR:#DCF53B
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-SUMMARY:◎ 澳大利亚网球公开赛 2027
+SUMMARY:◎ 澳大利亚网球公开赛 / Australian Open 2027
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261219T035342Z
+DTSTAMP:20261219T031446Z
 UID:tournament-2027-australian-open@tennisdata.io
-DESCRIPTION:四大满贯｜男女赛事合并展示\n\n男子赛事：\nGr
- and Slam · Hard\nDefending champion: Carlos Alcaraz\n\nDraw and results: 
- https://tennisdata.io/tournaments/2027-australian-open\n\nTennisData · Te
- nnis by the numbers\n\n女子赛事：\nGrand Slam · Hard\nDefending cham
- pion: Elena Rybakina\n\nDraw and results: https://tennisdata.io/tournament
- s/2027-wta-australian-open\n\nTennisData · Tennis by the numbers
+DESCRIPTION:赛事日期 / Dates: 2027-01-17 – 2027-01-31\n\n全天赛
+ 事日程，非单场开赛时间 / All-day tournament schedule\, not indi
+ vidual match times\n\n地点 / Location: 墨尔本 / Melbourne\n\n四大
+ 满贯｜男女赛事合并展示 / Grand Slam | Men’s and women’s eve
+ nts combined\n\n男子赛事 / Men：\n级别 / Level: 四大满贯 / Gran
+ d Slam\n场地 / Surface: 硬地 / Hard\n卫冕冠军 / Defending champion
+ : Carlos Alcaraz\n\n签表及赛果 / Draw and results: https://tennisdata
+ .io/tournaments/2027-australian-open\n\n数据来源 / Source: TennisData 
+ · Tennis by the numbers\n\n女子赛事 / Women：\n级别 / Level: 四
+ 大满贯 / Grand Slam\n场地 / Surface: 硬地 / Hard\n卫冕冠军 / De
+ fending champion: Elena Rybakina\n\n签表及赛果 / Draw and results: ht
+ tps://tennisdata.io/tournaments/2027-wta-australian-open\n\n数据来源 /
+  Source: TennisData · Tennis by the numbers
 LOCATION:Melbourne
 TRANSP:TRANSPARENT
 URL:https://tennisdata.io/tournaments/2027-australian-open
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:◎ 法国网球公开赛 2027
+SUMMARY:◎ 法国网球公开赛 / Roland Garros 2027
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270607
-DTSTAMP:20261219T035342Z
+DTSTAMP:20261219T031446Z
 UID:tournament-2027-roland-garros@tennisdata.io
-DESCRIPTION:四大满贯｜男女赛事合并展示\n\n男子赛事：\nGr
- and Slam · Clay\nDefending champion: Alexander Zverev\n\nDraw and results
- : https://tennisdata.io/tournaments/2027-roland-garros\n\nTennisData · Te
- nnis by the numbers\n\n女子赛事：\nGrand Slam · Clay\nDefending cham
- pion: Mirra Andreeva\n\nDraw and results: https://tennisdata.io/tournament
- s/2027-wta-french-open\n\nTennisData · Tennis by the numbers
+DESCRIPTION:赛事日期 / Dates: 2027-05-23 – 2027-06-06\n\n全天赛
+ 事日程，非单场开赛时间 / All-day tournament schedule\, not indi
+ vidual match times\n\n地点 / Location: 巴黎 / Paris\n\n四大满贯｜
+ 男女赛事合并展示 / Grand Slam | Men’s and women’s events combi
+ ned\n\n男子赛事 / Men：\n级别 / Level: 四大满贯 / Grand Slam\n
+ 场地 / Surface: 红土 / Clay\n卫冕冠军 / Defending champion: Alexan
+ der Zverev\n\n签表及赛果 / Draw and results: https://tennisdata.io/to
+ urnaments/2027-roland-garros\n\n数据来源 / Source: TennisData · Tenni
+ s by the numbers\n\n女子赛事 / Women：\n级别 / Level: 四大满贯 
+ / Grand Slam\n场地 / Surface: 红土 / Clay\n卫冕冠军 / Defending ch
+ ampion: Mirra Andreeva\n\n签表及赛果 / Draw and results: https://tenn
+ isdata.io/tournaments/2027-wta-french-open\n\n数据来源 / Source: Tenni
+ sData · Tennis by the numbers
 LOCATION:Paris
 TRANSP:TRANSPARENT
 URL:https://tennisdata.io/tournaments/2027-roland-garros
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:◎ 温布尔登网球锦标赛 2027
+SUMMARY:◎ 温布尔登网球锦标赛 / Wimbledon 2027
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270712
-DTSTAMP:20261219T035342Z
+DTSTAMP:20261219T031446Z
 UID:tournament-2027-wimbledon@tennisdata.io
-DESCRIPTION:四大满贯｜男女赛事合并展示\n\n男子赛事：\nGr
- and Slam · Grass\nDefending champion: Jannik Sinner\n\nDraw and results: 
- https://tennisdata.io/tournaments/2027-wimbledon\n\nTennisData · Tennis b
- y the numbers\n\n女子赛事：\nGrand Slam · Grass\nDefending champion:
-  Linda Noskova\n\nDraw and results: https://tennisdata.io/tournaments/2027
- -wta-wimbledon\n\nTennisData · Tennis by the numbers
+DESCRIPTION:赛事日期 / Dates: 2027-06-28 – 2027-07-11\n\n全天赛
+ 事日程，非单场开赛时间 / All-day tournament schedule\, not indi
+ vidual match times\n\n地点 / Location: 伦敦 / London\n\n四大满贯
+ ｜男女赛事合并展示 / Grand Slam | Men’s and women’s events co
+ mbined\n\n男子赛事 / Men：\n级别 / Level: 四大满贯 / Grand Slam
+ \n场地 / Surface: 草地 / Grass\n卫冕冠军 / Defending champion: Jan
+ nik Sinner\n\n签表及赛果 / Draw and results: https://tennisdata.io/to
+ urnaments/2027-wimbledon\n\n数据来源 / Source: TennisData · Tennis by
+  the numbers\n\n女子赛事 / Women：\n级别 / Level: 四大满贯 / Gr
+ and Slam\n场地 / Surface: 草地 / Grass\n卫冕冠军 / Defending champ
+ ion: Linda Noskova\n\n签表及赛果 / Draw and results: https://tennisda
+ ta.io/tournaments/2027-wta-wimbledon\n\n数据来源 / Source: TennisData 
+ · Tennis by the numbers
 LOCATION:London
 TRANSP:TRANSPARENT
 URL:https://tennisdata.io/tournaments/2027-wimbledon
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:◎ 美国网球公开赛 2027
+SUMMARY:◎ 美国网球公开赛 / US Open 2027
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270913
-DTSTAMP:20261219T035342Z
+DTSTAMP:20261219T031446Z
 UID:tournament-2027-us-open@tennisdata.io
-DESCRIPTION:四大满贯｜男女赛事合并展示\n\n男子赛事：\nGr
- and Slam · Hard\nDefending champion: Alexander Zverev\n\nDraw and results
- : https://tennisdata.io/tournaments/2027-us-open\n\nTennisData · Tennis b
- y the numbers\n\n女子赛事：\nGrand Slam · Hard\nDefending champion: 
- Elena Rybakina\n\nDraw and results: https://tennisdata.io/tournaments/2027
- -wta-us-open\n\nTennisData · Tennis by the numbers
+DESCRIPTION:赛事日期 / Dates: 2027-08-29 – 2027-09-12\n\n全天赛
+ 事日程，非单场开赛时间 / All-day tournament schedule\, not indi
+ vidual match times\n\n地点 / Location: 纽约 / New York\n\n四大满贯
+ ｜男女赛事合并展示 / Grand Slam | Men’s and women’s events co
+ mbined\n\n男子赛事 / Men：\n级别 / Level: 四大满贯 / Grand Slam
+ \n场地 / Surface: 硬地 / Hard\n卫冕冠军 / Defending champion: Alex
+ ander Zverev\n\n签表及赛果 / Draw and results: https://tennisdata.io/
+ tournaments/2027-us-open\n\n数据来源 / Source: TennisData · Tennis by
+  the numbers\n\n女子赛事 / Women：\n级别 / Level: 四大满贯 / Gr
+ and Slam\n场地 / Surface: 硬地 / Hard\n卫冕冠军 / Defending champi
+ on: Elena Rybakina\n\n签表及赛果 / Draw and results: https://tennisda
+ ta.io/tournaments/2027-wta-us-open\n\n数据来源 / Source: TennisData ·
+  Tennis by the numbers
 LOCATION:New York
 TRANSP:TRANSPARENT
 URL:https://tennisdata.io/tournaments/2027-us-open
