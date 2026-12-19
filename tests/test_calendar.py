@@ -1,21 +1,35 @@
-import unittest, sys
+import unittest, sys, datetime as dt
+from unittest.mock import patch
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import update
 class Tests(unittest.TestCase):
-    def test_fold(self):
-        s='SUMMARY:'+ '网球'*60
-        f=update.fold(s); self.assertTrue(all(len(x.encode())<=75 for x in f.split('\r\n'))); self.assertEqual(f.replace('\r\n ',''),s)
-    def test_seed(self):
-        self.assertGreaterEqual(len(update.seed()),115)
-        self.assertGreaterEqual(sum(e["cat"]=="slam" for e in update.seed().values()),4)
-    def test_end(self):
-        e=next(e for e in update.seed().values() if '澳网' in e['title']); e.update(stamp='20261219T000000Z',seq=0)
-        self.assertIn('DTEND;VALUE=DATE:20270201',update.event('test',e))
+    def row(self):
+        return {'matchId':123,'startTime':'2027-01-17T08:30:00Z','startTimeStatus':'scheduled','tournament':{'name':'Australian Open'},'round':{'name':'Final'},'player1':{'name':'A'},'player2':{'name':'B'}}
     def test_match(self):
-        m={'id':'1','date':'2027-01-17T08:00:00Z','timeValid':True,'competitors':[{'athlete':{'displayName':'A'}},{'athlete':{'displayName':'B'}}]}
-        p={'events':[{'name':'Australian Open','groupings':[{'name':'Mens Singles','competitions':[m]}]}]}
-        a=update.parse(p,'atp'); self.assertEqual(len(a),1); m['timeValid']=False; self.assertFalse(update.parse(p,'atp'))
-    def test_files(self):
-        for p in update.OUT.glob('*.ics'):
-            b=p.read_bytes(); self.assertTrue(b.startswith(b'BEGIN:VCALENDAR\r\n')); self.assertTrue(b.endswith(b'END:VCALENDAR\r\n')); self.assertTrue(all(len(l)<=75 for l in b.split(b'\r\n')))
+        uid,stamp,title=update.parse_match(self.row(),'atp')
+        self.assertEqual(uid,'atp-123@personal-tennis-calendar')
+        self.assertEqual(stamp.hour,8)
+        self.assertIn('决赛',title)
+    def test_tba(self):
+        self.assertIsNone(update.parse_match({**self.row(),'startTimeStatus':'not_scheduled'},'atp'))
+    def test_reschedule(self):
+        uid,stamp,title=update.parse_match(self.row(),'atp')
+        old=update.match_event(uid,stamp,title)
+        same=update.match_event(uid,stamp,title,old)
+        self.assertEqual(same.to_ical(),old.to_ical())
+        new=update.match_event(uid,stamp+dt.timedelta(hours=2),title,old)
+        self.assertEqual(str(new['UID']),str(old['UID']))
+        self.assertEqual(int(new['SEQUENCE']),1)
+    def test_pagination_cap(self):
+        with patch.object(update,'fetch',return_value=b'{"data":[{}],"hasNextPage":true}') as f:
+            with self.assertRaises(ValueError):
+                list(update.fixtures('test','atp'))
+            self.assertEqual(f.call_count,2)
+    def test_empty(self):
+        with patch.object(update,'fetch',return_value=b'{"data":[],"hasNextPage":false}'):
+            self.assertEqual(list(update.fixtures('test','wta')),[])
+    def test_invalid_time(self):
+        with self.assertRaises(ValueError):
+            update.parse_match({**self.row(),'startTime':'2027-01-17T08:30:00'},'atp')
+if __name__=='__main__': unittest.main()
