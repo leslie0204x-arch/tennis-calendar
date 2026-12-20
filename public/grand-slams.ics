@@ -15,7 +15,7 @@ BEGIN:VEVENT
 SUMMARY:◎ 澳大利亚网球公开赛 / Australian Open 2027
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261219T042210Z
+DTSTAMP:20261220T092511Z
 UID:tournament-2027-australian-open@tennisdata.io
 DESCRIPTION:赛事日期 / Dates: 2027-01-17 – 2027-01-31\n\n全天赛
  事日程，非单场开赛时间 / All-day tournament schedule\, not indi
@@ -38,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:◎ 法国网球公开赛 / Roland Garros 2027
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270607
-DTSTAMP:20261219T042210Z
+DTSTAMP:20261220T092511Z
 UID:tournament-2027-roland-garros@tennisdata.io
 DESCRIPTION:赛事日期 / Dates: 2027-05-23 – 2027-06-06\n\n全天赛
  事日程，非单场开赛时间 / All-day tournament schedule\, not indi
@@ -61,7 +61,7 @@ BEGIN:VEVENT
 SUMMARY:◎ 温布尔登网球锦标赛 / Wimbledon 2027
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270712
-DTSTAMP:20261219T042210Z
+DTSTAMP:20261220T092511Z
 UID:tournament-2027-wimbledon@tennisdata.io
 DESCRIPTION:赛事日期 / Dates: 2027-06-28 – 2027-07-11\n\n全天赛
  事日程，非单场开赛时间 / All-day tournament schedule\, not indi
@@ -84,7 +84,7 @@ BEGIN:VEVENT
 SUMMARY:◎ 美国网球公开赛 / US Open 2027
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270913
-DTSTAMP:20261219T042210Z
+DTSTAMP:20261220T092511Z
 UID:tournament-2027-us-open@tennisdata.io
 DESCRIPTION:赛事日期 / Dates: 2027-08-29 – 2027-09-12\n\n全天赛
  事日程，非单场开赛时间 / All-day tournament schedule\, not indi
