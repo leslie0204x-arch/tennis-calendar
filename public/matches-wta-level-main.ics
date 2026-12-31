@@ -99,4 +99,201 @@ X-TENNIS-LEVEL:main
 X-TENNIS-PLAYERS:["Donna Vekic", "Yulia Putintseva"]
 X-TENNIS-ROUND:other
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q1｜Shuai Zhang vs Storm Hunter
+DTSTART:20270101T030000Z
+DTSTAMP:20261231T171951Z
+UID:wta-3182087@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Shuai Zhang", "Storm Hunter"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q1｜Jil Teichmann vs Katarzyna Kawa
+DTSTART:20270101T030000Z
+DTSTAMP:20261231T171951Z
+UID:wta-3182090@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Jil Teichmann", "Katarzyna Kawa"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q1｜Maria Timofeeva vs Teodora Kostovic
+DTSTART:20270101T030000Z
+DTSTAMP:20261231T171951Z
+UID:wta-3182095@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Maria Timofeeva", "Teodora Kostovic"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q1｜I Wen Wan vs Elizara Yaneva
+DTSTART:20270101T030000Z
+DTSTAMP:20261231T171951Z
+UID:wta-3182098@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["I Wen Wan", "Elizara Yaneva"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q1｜Oleksandra Oliynykova vs Olivia Gade
+ cki
+DTSTART:20270101T013000Z
+DTSTAMP:20261231T171951Z
+UID:wta-3182092@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Oleksandra Oliynykova", "Olivia Gadecki"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q1｜Polina Kudermetova vs Rebecca Sramko
+ va
+DTSTART:20270101T013000Z
+DTSTAMP:20261231T171951Z
+UID:wta-3182094@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Polina Kudermetova", "Rebecca Sramkova"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q1｜Anastasiia Sobolieva vs Noma Akugue 
+ Noha
+DTSTART:20270101T013000Z
+DTSTAMP:20261231T171951Z
+UID:wta-3182096@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Anastasiia Sobolieva", "Noma Akugue Noha"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q1｜Tahlia Kokkinis vs Lucia Bronzetti
+DTSTART:20270101T013000Z
+DTSTAMP:20261231T171951Z
+UID:wta-3182097@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Tahlia Kokkinis", "Lucia Bronzetti"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q1｜Aliaksandra Sasnovich vs Maddison In
+ glis
+DTSTART:20270101T000000Z
+DTSTAMP:20261231T171951Z
+UID:wta-3182088@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Aliaksandra Sasnovich", "Maddison Inglis"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q1｜Lizette Cabrera vs Kristina Liutova
+DTSTART:20270101T000000Z
+DTSTAMP:20261231T171951Z
+UID:wta-3182089@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Lizette Cabrera", "Kristina Liutova"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q1｜Jodie Anna Burrage vs Kayla Day
+DTSTART:20270101T000000Z
+DTSTAMP:20261231T171951Z
+UID:wta-3182091@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Jodie Anna Burrage", "Kayla Day"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q1｜Anastasia Zakharova vs Irina-Camelia
+  Begu
+DTSTART:20270101T000000Z
+DTSTAMP:20261231T171951Z
+UID:wta-3182093@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Anastasia Zakharova", "Irina-Camelia Begu"]
+X-TENNIS-ROUND:other
+END:VEVENT
 END:VCALENDAR
