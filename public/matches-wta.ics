@@ -19,6 +19,188 @@ X-TENNIS-PLAYERS:["Elise Mertens", "Solana Sierra"]
 X-TENNIS-ROUND:other
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: First｜Tatjana Maria vs Katie Boulter
+DTSTART:20270103T000000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204632@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Tatjana Maria", "Katie Boulter"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: First｜Ekaterina Alexandrova vs Sara Bej
+ lek
+DTSTART:20270103T000000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204639@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Ekaterina Alexandrova", "Sara Bejlek"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: First｜Jasmine Paolini vs Anhelina Kalin
+ ina
+DTSTART:20270103T000000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204640@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Jasmine Paolini", "Anhelina Kalinina"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: First｜Kamilla Rakhimova vs Daria Kasatk
+ ina
+DTSTART:20270103T000000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204663@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Kamilla Rakhimova", "Daria Kasatkina"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: First｜Alycia Parks vs Elena Gabriela Ru
+ se
+DTSTART:20270103T000000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204664@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Alycia Parks", "Elena Gabriela Ruse"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: First｜Ann Li vs Liudmila Samsonova
+DTSTART:20270103T000000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204667@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Ann Li", "Liudmila Samsonova"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: First｜Peyton Stearns vs Zeynep Sonmez
+DTSTART:20270103T000000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204670@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Peyton Stearns", "Zeynep Sonmez"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: First｜Ashlyn Krueger vs Kimberly Birrel
+ l
+DTSTART:20270103T000000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204673@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Ashlyn Krueger", "Kimberly Birrell"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: First｜Nikola Bartunkova vs Magdalena Fr
+ ech
+DTSTART:20270103T000000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204674@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Nikola Bartunkova", "Magdalena Frech"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: First｜Emerson Jones vs Cristina Bucsa
+DTSTART:20270103T000000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204678@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Emerson Jones", "Cristina Bucsa"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / United Cup - Australia｜女单 / Women’s si
+ ngles 轮次 / Round: Robin｜Cori Gauff vs Yulia Putintseva
+DTSTART:20270102T090000Z
+DTSTAMP:20270101T110726Z
+UID:wta-2967538@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Cori Gauff", "Yulia Putintseva"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎾 网球赛事 / United Cup - Australia｜女单 / Women’s si
  ngles 轮次 / Round: Robin｜Linda Noskova vs Maria Sakkari
 DTSTART:20270102T063000Z
@@ -32,6 +214,86 @@ DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
  ur
 X-TENNIS-LEVEL:main
 X-TENNIS-PLAYERS:["Linda Noskova", "Maria Sakkari"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q3｜Shuai Zhang vs Elizara Yaneva
+DTSTART:20270102T030000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3203578@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Shuai Zhang", "Elizara Yaneva"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q3｜Maria Timofeeva vs Jil Teichmann
+DTSTART:20270102T030000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3206881@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Maria Timofeeva", "Jil Teichmann"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / ASB Classic - Auckland｜女单 / Women’s si
+ ngles 轮次 / Round: Q1｜Justina Mikulskyte vs Emiliana Arango
+DTSTART:20270102T023000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204691@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Justina Mikulskyte", "Emiliana Arango"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / ASB Classic - Auckland｜女单 / Women’s si
+ ngles 轮次 / Round: Q1｜Lisa Pigato vs Sara Sorribes Tormo
+DTSTART:20270102T023000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204694@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Lisa Pigato", "Sara Sorribes Tormo"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / ASB Classic - Auckland｜女单 / Women’s si
+ ngles 轮次 / Round: Q1｜Aishi Das vs Gabriela Andrea Knutson
+DTSTART:20270102T023000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204698@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Aishi Das", "Gabriela Andrea Knutson"]
 X-TENNIS-ROUND:other
 END:VEVENT
 BEGIN:VEVENT
@@ -51,6 +313,119 @@ X-TENNIS-PLAYERS:["Elisabetta Cocciaretto", "Clara Tauson"]
 X-TENNIS-ROUND:other
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q3｜Irina-Camelia Begu vs Kayla Day
+DTSTART:20270102T013000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3199466@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Irina-Camelia Begu", "Kayla Day"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q3｜Rebecca Sramkova vs Lucia Bronzetti
+DTSTART:20270102T013000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3202556@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Rebecca Sramkova", "Lucia Bronzetti"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / ASB Classic - Auckland｜女单 / Women’s si
+ ngles 轮次 / Round: Q1｜Caroline Dolehide vs Ayla Aksu
+DTSTART:20270102T010000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204690@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Caroline Dolehide", "Ayla Aksu"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / ASB Classic - Auckland｜女单 / Women’s si
+ ngles 轮次 / Round: Q1｜Oksana Selekhmeteva vs Monique Barry
+DTSTART:20270102T010000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204695@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Oksana Selekhmeteva", "Monique Barry"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / ASB Classic - Auckland｜女单 / Women’s si
+ ngles 轮次 / Round: Q1｜Robin Montgomery vs Nadia Podoroska
+DTSTART:20270102T010000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204696@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Robin Montgomery", "Nadia Podoroska"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q3｜Aliaksandra Sasnovich vs Lizette Cab
+ rera
+DTSTART:20270102T000000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3198442@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Aliaksandra Sasnovich", "Lizette Cabrera"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜女单 / W
+ omen’s singles 轮次 / Round: Q3｜Olivia Gadecki vs Noma Akugue Noha
+DTSTART:20270102T000000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3202561@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Olivia Gadecki", "Noma Akugue Noha"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎾 网球赛事 / United Cup - Australia｜女单 / Women’s si
  ngles 轮次 / Round: Robin｜Diane Parry vs Emma Raducanu
 DTSTART:20270101T233000Z
@@ -64,6 +439,102 @@ DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
  ur
 X-TENNIS-LEVEL:main
 X-TENNIS-PLAYERS:["Diane Parry", "Emma Raducanu"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / ASB Classic - Auckland｜女单 / Women’s si
+ ngles 轮次 / Round: Q1｜Julia Grabher vs Yeon Woo Ku
+DTSTART:20270101T233000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204688@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Julia Grabher", "Yeon Woo Ku"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / ASB Classic - Auckland｜女单 / Women’s si
+ ngles 轮次 / Round: Q1｜Irene Burillo vs Mai Hontama
+DTSTART:20270101T233000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204689@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Irene Burillo", "Mai Hontama"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / ASB Classic - Auckland｜女单 / Women’s si
+ ngles 轮次 / Round: Q1｜Elizabeth Mandlik vs Veronika Erjavec
+DTSTART:20270101T233000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204693@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Elizabeth Mandlik", "Veronika Erjavec"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / ASB Classic - Auckland｜女单 / Women’s si
+ ngles 轮次 / Round: Q1｜Anna-Lena Friedsam vs Anna Siskova
+DTSTART:20270101T220000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204687@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Anna-Lena Friedsam", "Anna Siskova"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / ASB Classic - Auckland｜女单 / Women’s si
+ ngles 轮次 / Round: Q1｜Guiomar Zuleta De Reales vs Elyse Tse
+DTSTART:20270101T220000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204692@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Guiomar Zuleta De Reales", "Elyse Tse"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / ASB Classic - Auckland｜女单 / Women’s si
+ ngles 轮次 / Round: Q1｜Mary Stoiana vs Ekaterine Gorgodze
+DTSTART:20270101T220000Z
+DTSTAMP:20270101T110726Z
+UID:wta-3204697@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Mary Stoiana", "Ekaterine Gorgodze"]
 X-TENNIS-ROUND:other
 END:VEVENT
 BEGIN:VEVENT
