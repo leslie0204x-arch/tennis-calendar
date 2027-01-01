@@ -5,6 +5,22 @@ X-WR-CALNAME:WTA 女子 / Women · 巡回赛（级别未细分） / Main T
  our
 BEGIN:VEVENT
 SUMMARY:🎾 网球赛事 / United Cup - Australia｜女单 / Women’s si
+ ngles 轮次 / Round: Robin｜Tamara Korpatsch vs Belinda Bencic
+DTSTART:20270103T033000Z
+DTSTAMP:20270101T235019Z
+UID:wta-2967532@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Tamara Korpatsch", "Belinda Bencic"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / United Cup - Australia｜女单 / Women’s si
  ngles 轮次 / Round: Robin｜Elise Mertens vs Solana Sierra
 DTSTART:20270103T010000Z
 DTSTAMP:20261221T002923Z
@@ -492,6 +508,22 @@ X-TENNIS-ROUND:other
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎾 网球赛事 / ASB Classic - Auckland｜女单 / Women’s si
+ ngles 轮次 / Round: Q1｜Mary Stoiana vs Ekaterine Gorgodze
+DTSTART:20270101T220500Z
+DTSTAMP:20270101T235020Z
+UID:wta-3204697@personal-tennis-calendar
+SEQUENCE:2
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Mary Stoiana", "Ekaterine Gorgodze"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / ASB Classic - Auckland｜女单 / Women’s si
  ngles 轮次 / Round: Q1｜Anna-Lena Friedsam vs Anna Siskova
 DTSTART:20270101T220000Z
 DTSTAMP:20270101T110726Z
@@ -520,22 +552,6 @@ DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
  ur
 X-TENNIS-LEVEL:main
 X-TENNIS-PLAYERS:["Guiomar Zuleta De Reales", "Elyse Tse"]
-X-TENNIS-ROUND:other
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎾 网球赛事 / ASB Classic - Auckland｜女单 / Women’s si
- ngles 轮次 / Round: Q1｜Mary Stoiana vs Ekaterine Gorgodze
-DTSTART:20270101T220000Z
-DTSTAMP:20270101T110726Z
-UID:wta-3204697@personal-tennis-calendar
-SEQUENCE:0
-DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
- 结束时间未确定。\nScheduled start\; subject to change due to earli
- er matches or weather. End time is not confirmed.\n数据来源 / Source: 
- Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
- ur
-X-TENNIS-LEVEL:main
-X-TENNIS-PLAYERS:["Mary Stoiana", "Ekaterine Gorgodze"]
 X-TENNIS-ROUND:other
 END:VEVENT
 BEGIN:VEVENT
