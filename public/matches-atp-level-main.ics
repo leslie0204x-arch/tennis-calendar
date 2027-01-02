@@ -4,6 +4,120 @@ PRODID:-//Personal Tennis Calendar//ZH
 X-WR-CALNAME:ATP 男子 / Men · 巡回赛（级别未细分） / Main Tou
  r
 BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Hong Kong Tennis Open - Hong Kong｜男单 / M
+ en’s singles 轮次 / Round: First｜Zhizhen Zhang vs Juncheng Shang
+DTSTART:20270104T020000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4739280@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Zhizhen Zhang", "Juncheng Shang"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Hong Kong Tennis Open - Hong Kong｜男单 / M
+ en’s singles 轮次 / Round: First｜Miomir Kecmanovic vs Jaume Antoni M
+ unar Clar
+DTSTART:20270104T020000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4739283@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Miomir Kecmanovic", "Jaume Antoni Munar Clar"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Hong Kong Tennis Open - Hong Kong｜男单 / M
+ en’s singles 轮次 / Round: First｜Alex Molcan vs Valentin Vacherot
+DTSTART:20270104T020000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4739284@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Alex Molcan", "Valentin Vacherot"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Hong Kong Tennis Open - Hong Kong｜男单 / M
+ en’s singles 轮次 / Round: First｜Zizou Bergs vs Roman Safiullin
+DTSTART:20270104T020000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4739286@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Zizou Bergs", "Roman Safiullin"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Hong Kong Tennis Open - Hong Kong｜男单 / M
+ en’s singles 轮次 / Round: First｜Terence Atmane vs Lorenzo Musetti
+DTSTART:20270104T020000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4739288@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Terence Atmane", "Lorenzo Musetti"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Hong Kong Tennis Open - Hong Kong｜男单 / M
+ en’s singles 轮次 / Round: First｜Chak Lam Coleman Wong vs Martin Lan
+ daluce
+DTSTART:20270104T020000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4739289@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Chak Lam Coleman Wong", "Martin Landaluce"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Hong Kong Tennis Open - Hong Kong｜男单 / M
+ en’s singles 轮次 / Round: First｜Alex Michelsen vs Tallon Griekspoor
+DTSTART:20270104T020000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4739292@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Alex Michelsen", "Tallon Griekspoor"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜男单 / M
  en’s singles 轮次 / Round: First｜Alexander Zverev vs Adolfo Daniel V
  allejo
@@ -168,6 +282,135 @@ X-TENNIS-PLAYERS:["Facundo Diaz Acosta", "Adrian Mannarino"]
 X-TENNIS-ROUND:other
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / United Cup - Australia｜男单 / Men’s sing
+ les 轮次 / Round: Robin｜Jiri Lehecka vs Fabian Marozsan
+DTSTART:20270103T233000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4367038@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Jiri Lehecka", "Fabian Marozsan"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / United Cup - Australia｜男单 / Men’s sing
+ les 轮次 / Round: Robin｜Felix Auger Aliassime vs Flavio Cobolli
+DTSTART:20270103T101000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4367034@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Felix Auger Aliassime", "Flavio Cobolli"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / United Cup - Australia｜男单 / Men’s sing
+ les 轮次 / Round: Robin｜Rinky Hijikata vs Arthur Fery
+DTSTART:20270103T080000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4367036@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Rinky Hijikata", "Arthur Fery"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Hong Kong Tennis Open - Hong Kong｜男单 / M
+ en’s singles 轮次 / Round: Q1｜Jenson Brooksby vs Michael Mmoh
+DTSTART:20270103T070000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4746038@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Jenson Brooksby", "Michael Mmoh"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Hong Kong Tennis Open - Hong Kong｜男单 / M
+ en’s singles 轮次 / Round: Q1｜Rei Sakamoto vs Lorenzo Sonego
+DTSTART:20270103T070000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4746047@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Rei Sakamoto", "Lorenzo Sonego"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Hong Kong Tennis Open - Hong Kong｜男单 / M
+ en’s singles 轮次 / Round: Q1｜Aleksandar Kovacevic vs Stefanos Sakel
+ laridis
+DTSTART:20270103T053000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4746037@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Aleksandar Kovacevic", "Stefanos Sakellaridis"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Hong Kong Tennis Open - Hong Kong｜男单 / M
+ en’s singles 轮次 / Round: Q1｜Kyrian Jacquet vs Francesco Passaro
+DTSTART:20270103T053000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4746040@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Kyrian Jacquet", "Francesco Passaro"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Hong Kong Tennis Open - Hong Kong｜男单 / M
+ en’s singles 轮次 / Round: Q1｜Thijs Boogaard vs Marcos Giron
+DTSTART:20270103T053000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4746049@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Thijs Boogaard", "Marcos Giron"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜男单 / M
  en’s singles 轮次 / Round: First｜Diego Dedura vs Jaime Faria
 DTSTART:20270103T040000Z
@@ -197,6 +440,72 @@ DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
  ur
 X-TENNIS-LEVEL:main
 X-TENNIS-PLAYERS:["Ethan Quinn", "Otto Virtanen"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Brisbane International - Brisbane｜男单 / M
+ en’s singles 轮次 / Round: Q3｜Titouan Droguet vs Nishesh Basavareddy
+DTSTART:20270103T040000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4740923@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Titouan Droguet", "Nishesh Basavareddy"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Hong Kong Tennis Open - Hong Kong｜男单 / M
+ en’s singles 轮次 / Round: Q1｜Christopher O'Connell vs Clement Chide
+ kh
+DTSTART:20270103T040000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4746027@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Christopher O'Connell", "Clement Chidekh"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Hong Kong Tennis Open - Hong Kong｜男单 / M
+ en’s singles 轮次 / Round: Q1｜Roman Andres Burruchaga vs Dylan Dietr
+ ich
+DTSTART:20270103T040000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4746042@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Roman Andres Burruchaga", "Dylan Dietrich"]
+X-TENNIS-ROUND:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 网球赛事 / Hong Kong Tennis Open - Hong Kong｜男单 / M
+ en’s singles 轮次 / Round: Q1｜Kai Thompson vs Michael Zheng
+DTSTART:20270103T040000Z
+DTSTAMP:20270102T162442Z
+UID:atp-4746050@personal-tennis-calendar
+SEQUENCE:0
+DESCRIPTION:计划开赛时间；可能因前序比赛或天气变化。
+ 结束时间未确定。\nScheduled start\; subject to change due to earli
+ er matches or weather. End time is not confirmed.\n数据来源 / Source: 
+ Tennis API\n赛事级别 / Level: 巡回赛（级别未细分） / Main To
+ ur
+X-TENNIS-LEVEL:main
+X-TENNIS-PLAYERS:["Kai Thompson", "Michael Zheng"]
 X-TENNIS-ROUND:other
 END:VEVENT
 BEGIN:VEVENT
